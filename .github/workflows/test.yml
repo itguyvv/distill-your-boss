@@ -16,4 +16,7 @@ jobs:
         with:
           node-version: ${{ matrix.node }}
       - run: node tests/test.js
+      - run: node tests/management.js
+      - run: node tests/integration.js
       - run: node --check site/app.js
+      - run: node --check site/lab.js

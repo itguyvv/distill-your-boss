@@ -1,21 +1,21 @@
-name: "Office bug · 领导 BUG"
-description: "One fictional line and a better question · 一句虚构台词和一个更好的问题"
-title: "[Office bug] "
+name: "Break a rule · 提交管理反例"
+description: "A fictional case that changes a decision · 用虚构案例推翻一条经验"
+title: "[Case] "
 body:
   - type: textarea
-    id: line
+    id: trigger
     attributes:
-      label: "Fictional message · 虚构台词"
-      description: "No real messages, names or screenshots. 请勿上传真实记录、姓名或截图。"
+      label: "Trigger and usual response · 条件与惯例"
+      description: "Fiction only. No records or names. 只用虚构信息。"
     validations:
       required: true
   - type: textarea
-    id: question
+    id: exception
     attributes:
-      label: "What decision is missing? · 还缺哪个决定？"
+      label: "What went wrong? · 这次为什么失效？"
     validations:
       required: true
   - type: textarea
-    id: negative
+    id: expected
     attributes:
-      label: "When should we ignore it? · 哪种情况不该命中？"
+      label: "Expected action or escalation · 应该怎么处理或转交？"

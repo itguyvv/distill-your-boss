@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      name="description"
+      content="Lint a work message, get a tactful reply and download an anonymous roast. 蒸馏领导的指令，带走能发的回复。"
+    />
+    <meta
+      property="og:title"
+      content="Boss.skill — Distill Your Boss · 蒸馏你的领导"
+    />
+    <meta
+      property="og:image"
+      content="https://itguyvv.github.io/distill-your-boss/assets/social.png"
+    />
+    <meta name="referrer" content="no-referrer" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; connect-src 'none'; object-src 'none'; img-src 'self' data: blob:; base-uri 'none'; form-action 'none'"
+    />
+    <title>Boss.skill — Distill Your Boss</title>
+    <link rel="icon" href="assets/boss.png" />
+    <link rel="stylesheet" href="site/style.css" />
+    <script defer src="scripts/rules.js"></script>
+    <script defer src="scripts/playbook.js"></script>
+    <script defer src="scripts/engine.js"></script>
+    <script defer src="site/app.js"></script>
+  </head>
+  <body>
+    <header>
+      <b>Boss<span>.skill</span></b>
+      <nav>
+        <a href="index.html">← Boss.skill</a><button id="lang">中文</button
+        ><a href="https://github.com/itguyvv/distill-your-boss">★ GitHub ↗</a>
+      </nav>
+    </header>
+    <main>
+      <section class="hero">
+        <div>
+          <small>OFFICE BUGS DEPT. &nbsp; / &nbsp; 01</small>
+          <h1 id="headline"></h1>
+          <p id="tag"></p>
+        </div>
+        <img id="logo" alt="" src="assets/boss.png" />
+      </section>
+      <section class="desk">
+        <article class="input">
+          <div class="line">
+            <label for="msg" id="label"></label><button id="next"></button>
+          </div>
+          <textarea
+            id="msg"
+            maxlength="12000"
+            spellcheck="false"
+            autocomplete="off"
+          ></textarea>
+          <button class="red" id="run"></button><small id="notice"></small>
+          <section id="patch"></section>
+        </article>
+        <article class="receipt" aria-live="polite">
+          <div class="line"><small id="receipt"></small><b id="count"></b></div>
+          <h2 id="title"></h2>
+          <p id="joke"></p>
+          <div id="items"></div>
+          <div class="reply">
+            <small id="sub"></small>
+            <p id="answer"></p>
+            <button id="copy"></button>
+          </div>
+          <div class="actions">
+            <button id="save"></button><button id="skill"></button>
+          </div>
+          <small id="status" role="status"></small>
+        </article>
+      </section>
+      <details>
+        <summary id="testLabel"></summary>
+        <label id="lab2" for="hold"></label
+        ><textarea
+          id="hold"
+          maxlength="12000"
+          spellcheck="false"
+          autocomplete="off"
+        ></textarea
+        ><button id="test"></button>
+        <p id="score"></p>
+      </details>
+    </main>
+    <footer>
+      <span id="note"></span
+      ><a
+        href="https://github.com/itguyvv/distill-your-boss/issues/new/choose"
+        id="bug"
+      ></a>
+    </footer>
+  </body>
+</html>

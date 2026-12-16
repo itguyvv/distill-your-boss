@@ -1,4 +1,4 @@
 interface:
   display_name: "Boss.skill · 蒸馏你的领导"
-  short_description: "Debug the brief and draft a tactful reply"
-  default_prompt: "Use $distill-your-boss to review this redacted work request and draft a reply."
+  short_description: "Turn team decisions into reusable playbooks"
+  default_prompt: "Use $distill-your-boss to turn recent decisions into a management guide with exceptions and a handover test."

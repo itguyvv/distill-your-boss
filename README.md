@@ -1,58 +1,94 @@
-# Boss.skill · Distill Your Boss
+<div align="center">
 
-[简体中文](README.zh-CN.md) · [**Try it in your browser →**](https://itguyvv.github.io/distill-your-boss/#en) · [Download the skill](https://github.com/itguyvv/distill-your-boss/releases/latest/download/distill-your-boss.zip) · [18s trailer](https://github.com/itguyvv/distill-your-boss/releases/latest/download/boss-en.mp4)
+[**English**](README.md) · [**简体中文**](README.zh-CN.md)
 
-> **Company memo**　Everyone must turn their job into an AI skill.<br>
-> **Me**　Sure. Boss, you first.
+[![Boss.skill — Distill Your Boss. Decision guides, capacity plans, approval checks and a local team board.](assets/cover-en.png)](https://itguyvv.github.io/distill-your-boss/#en)
 
-Paste a work request. Get a joke for yourself, a question for your manager and a reusable skill for the next time someone says “just a quick fix”.
+**[Try the interactive lab ↗](https://itguyvv.github.io/distill-your-boss/#en)　·　[Download the skill ↓](https://github.com/itguyvv/distill-your-boss/releases/latest/download/distill-your-boss.zip)　·　[Watch 18 seconds ▶](https://github.com/itguyvv/distill-your-boss/releases/latest/download/boss-en.mp4)**
 
-[![Five fictional office messages checked by Boss.skill](assets/demo-en.gif)](https://itguyvv.github.io/distill-your-boss/#en)
+[![CI](https://github.com/itguyvv/distill-your-boss/actions/workflows/test.yml/badge.svg)](https://github.com/itguyvv/distill-your-boss/actions/workflows/test.yml) [![Release](https://img.shields.io/github/v/release/itguyvv/distill-your-boss?color=c53818)](https://github.com/itguyvv/distill-your-boss/releases/latest) [![License](https://img.shields.io/badge/license-MIT-176c52)](LICENSE)
 
-### Friday, 5:58 PM
+</div>
 
-> This is easy. I need it by EOD. Nothing else can slip.
+# Boss.skill
+
+**What would stop moving if you took Friday off?** Give Boss.skill two decisions that worked and one that went wrong. Get a handover guide that tells the team what to try, when to stop and who still needs to decide.
+
+Built for managers, founders, teammates and the AI agents they supervise. The browser lab works locally with no signup or API key. The optional agent skill handles interviews and free-form reasoning.
+
+## One team. Four decisions.
+
+| You need to… | What Boss.skill does | Take away |
+|---|---|---|
+| Hand over your role | Groups outcomes, points to sources and flags exceptions | A reusable **SKILL.md** |
+| Fit a rush order into the week | Checks capacity and dependencies in priority order | Work cards, held tasks and a trade-off |
+| Review a purchase | Combines related spend and checks evidence against supplied limits | A reasoned **simulation**, never a payment |
+| Push back without a fight | Explains the shortfall and proposes a choice | A reply you can edit and send |
+| Keep work moving | Tracks a local human/agent task board and checks completion evidence | A periodic review and JSON events |
+| Change your mind | Replays held-out cases, versions rules and pauses disputed advice | History, diff and rollback |
+
+[![Live playground walkthrough. A counterexample pauses a rule, two days go missing and a purchase gets escalated.](assets/demo-en.gif)](https://itguyvv.github.io/distill-your-boss/#en)
+
+**Try breaking it.** [Open the lab](https://itguyvv.github.io/distill-your-boss/#en) and click **Add a failed case**. The suggestion disappears. A manager who changes their mind when the facts change. Imagine that.
+
+## The Thursday test
+
+> “Keep Thursday’s refund fix. Squeeze in CSV export too.”
+
+Each needs two person-days. Only two are available. The original phrase checker missed this conflict. The planner makes the trade-off visible.
 
 ```diff
-- B001   Invisible estimate
-- B002   Deadline first
-- B005   No trade-off
-+ What can move if the two deadlines collide?
++ A   Refund fix     2 days   proposed
+- B   CSV export     2 days   needs a decision
 ```
 
-**The Deadline Magician** · The estimate is still loading. The deadline has shipped.
+**Draft reply** — “We have two person-days for four days of work. Can we keep refunds on Thursday and move export, or add two person-days of parallel help?”
 
-[Try a different boss](https://itguyvv.github.io/distill-your-boss/#en) with ten fictional examples. The PNG receipt contains only preset text, codes and the project address. Share the receipt. Leave the work chat out of it.
+## Start in a minute
 
-### Run locally
+**Browser** · [Use fictional cases](https://itguyvv.github.io/distill-your-boss/#en). Edit a decision, drag capacity or add related spend. The lab resets on refresh. Downloads may contain your inputs.
 
-No API key, npm install or account. Use Node.js 18+ and UTF-8 input.
+**Agent** · [Get the ZIP](https://github.com/itguyvv/distill-your-boss/releases/latest/download/distill-your-boss.zip). Extract the entire `distill-your-boss` folder into your skills directory, such as `~/.codex/skills/` or `~/.claude/skills/`. Start a fresh session. Try one of these prompts.
 
-```sh
+> Use distill-your-boss to interview me about the decisions people wait for when I'm away. Build a handover guide. Ask for a counterexample.
+>
+> Plan next week for one developer and one data agent. Preserve existing commitments. List who needs to approve each change.
+
+**Terminal** · Node.js 18+ with no package installation. Commands below use a POSIX shell or Git Bash.
+
+```bash
 git clone https://github.com/itguyvv/distill-your-boss.git
 cd distill-your-boss
-node scripts/boss.js lint < examples/en.txt
-node scripts/boss.js fix < examples/en.txt
-node scripts/boss.js test < examples/replay.txt
-node tests/test.js
+node scripts/boss.js profile < examples/team.json
+node scripts/boss.js plan < examples/project.json
+node scripts/boss.js screen < examples/approval.json
+node scripts/boss.js replay < examples/team.json
 ```
 
-### Give your agent the skill
+## See it learn, then disagree
 
-[Download the ZIP](https://github.com/itguyvv/distill-your-boss/releases/latest/download/distill-your-boss.zip). Extract the **distill-your-boss** folder into your agent’s skills directory, for example `~/.codex/skills/` or `~/.claude/skills/`. Start a fresh session. Ask “Use distill-your-boss to check this request and draft a reply.” The slash names below are conversational shortcuts in the skill. Hosts may expose different commands.
+In an empty demo workspace, the following commands update a **local** journal. Use a fresh `BOSS_HOME` for each run. The sample confirmation file approves a fictional advisory snapshot only.
 
-| Ask the agent | CLI mode | What you get locally |
-|---|---|---|
-| /distill-boss | distill | A reusable brief-review SKILL.md with relevant questions and methods |
-| /boss-lint | lint | Matched phrases and source line numbers |
-| /boss-fix | fix | Up to three questions you can paste into chat |
-| /boss-test | test | Repeated and new flags on a second sample |
-| /boss-report | report | A fictional title, joke and rule codes |
+```bash
+node scripts/boss.js learn < examples/team.json
+node scripts/boss.js diff
+node scripts/boss.js publish < examples/publish.json
+node scripts/boss.js decide < examples/request.json
+node scripts/boss.js learn < examples/conflict.json
+node scripts/boss.js decide < examples/request.json
+```
 
-One message per line. Separate replay samples with a line containing only `---`. Use `--json` for data or `--zh` for Chinese. Save generated skills in **another** folder to keep this project's SKILL.md intact.
+The first decision suggests deferring an internal recap. One negative outcome later, it routes the same request to review. Replaying an older version cannot erase the new evidence. [Read the command contract](references/local.md).
 
-### How it works
+## Where the boundaries are
 
-30 bilingual phrase checks feed ten management playbooks. The web app and CLI run the same local JavaScript. No analytics, uploads or model calls in the analyzer. Hosting providers may log page requests. An AI host follows its own data policy. Redact first.
+- **No implied authority.** Eligibility uses supplied fields. The tool does not verify identity, reserve budgets, pay invoices or send messages. Keep people in charge of commitments, employment matters and payments.
+- **No hidden model.** Local code groups structured events by normalized labels. Your host model can extract cases from redacted notes. Verify the extraction and the independence of each case.
+- **Private by default.** The lab has no analytics or input uploads. A hosting provider can log page requests. Agent hosts follow their own policies. Keep the unencrypted single-operator journal outside any web root.
+- **No invented accuracy.** [See reproducible checks](docs/benchmarks.md), including limitations and counterexamples.
 
-A hit is a reason to ask a question. The matcher can miss paraphrases, irony or context. No match proves nothing about quality. We don't score people or predict job losses. [Architecture and tests](docs/design.md) · [Contribute a fictional case](CONTRIBUTING.md) · [MIT](LICENSE)
+## Explore
+
+[Management manual](references/management.md) · [Architecture](docs/design.md) · [CLI and agent bridge](references/local.md) · [Sample cases](examples/) · [Contribute](CONTRIBUTING.md) · [MIT](LICENSE)
+
+**Still here for the joke?** [Roast a fictional memo](https://itguyvv.github.io/distill-your-boss/office.html#en). The original 30 checks and anonymous receipt live on. If the handover saved you a meeting, star the repo or [submit a case that breaks a rule](https://github.com/itguyvv/distill-your-boss/issues/new/choose).

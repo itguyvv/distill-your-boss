@@ -1,0 +1,10 @@
+{
+  "events": [
+    {
+      "id": "E4",
+      "trigger": "rush request",
+      "action": "Defer internal reporting first",
+      "outcome": "failure"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "base": 0,
+  "confirm": true,
+  "tests": [
+    {
+      "id": "H1",
+      "trigger": "rush request",
+      "exception": false,
+      "expect": "Defer internal reporting first"
+    },
+    {
+      "id": "H2",
+      "trigger": "rush request",
+      "exception": true,
+      "expect": null
+    },
+    {
+      "id": "H3",
+      "trigger": "release delay",
+      "exception": false,
+      "expect": null
+    },
+    {
+      "id": "H4",
+      "trigger": "new client",
+      "exception": false,
+      "expect": null
+    }
+  ]
+}

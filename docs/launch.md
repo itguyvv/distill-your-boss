@@ -1,38 +1,29 @@
 # Launch kit · 首发素材
 
-[Logo](../assets/boss.png) · [Link preview](../assets/social.png) · [English demo](../assets/demo-en.gif) · [中文演示](../assets/demo-zh.gif) · [MP4 × 2](https://github.com/itguyvv/distill-your-boss/releases/latest)
+[English MP4](https://github.com/itguyvv/distill-your-boss/releases/latest/download/boss-en.mp4) · [中文视频](https://github.com/itguyvv/distill-your-boss/releases/latest/download/boss-zh.mp4) · [Brand files](brand.md)
 
-### Short post
+## Short post
 
-Company memo: “Turn your job into an AI skill.”<br>
-Me: “Sure. Boss, you first.”
+Everyone was asked to turn their job into an AI skill. Boss, you first.
 
-I built a linter for management. It spots 30 office clichés, writes a polite reply and prints an anonymous roast. Try a fictional example and share the receipt. Who got the Human Cron Job?
+We tried turning two successful rush orders into a rule. Then we added one failed case. The rule stopped recommending itself. Try changing the evidence, planning a week or screening a purchase. No account required.
 
 https://itguyvv.github.io/distill-your-boss/#en
 
-### 中文短帖
+## 中文首发
 
-公司要求全员把自己蒸馏成 AI 技能。我想了想，全员应该也包括领导吧？
+公司要求全员把工作蒸馏成 AI 技能。我先拿领导试了试。
 
-于是我做了 Boss.skill。输入“这个很简单，今天下班前搞定”，收获一位工期魔术师。笑话留给自己，点复制只能复制到一句正经回复。
+前两次客户插单，推迟内部周报，两次都按时交付。第三次推迟的是监管月报。把这条失败记录加进去，看 AI 领导会不会改口。
 
-试试内置台词，看看你能抽到哪个角色。晒小票就好，别晒聊天记录。
+领导看完问我，明天出差，能带个自己走吗？
 
 https://itguyvv.github.io/distill-your-boss/#zh
 
-### Developer launch
+## Developer launch
 
-**Show HN — Boss.skill, a bilingual linter for management requests**
+**Show HN — Distill Your Boss, a local decision guide that pauses on counterexamples**
 
-I wanted to put “everything is top priority” through a unit test. This small local JavaScript tool pairs phrase matches with a decision to ask for. The CLI can replay a second message against an earlier set of flags. The optional agent skill asks for counterexamples. I’d love examples where a manager sounds vague in isolation but made a perfectly clear request in context. Fictional examples only, please.
+The interesting part was getting the tool to stop recommending yesterday’s successful shortcut. The same JS runs in the browser and CLI. It handles whole-task capacity, purchase simulations, case replay and local advisory snapshots. Try adding a failure and inspect the source. We welcome fictional edge cases.
 
 https://github.com/itguyvv/distill-your-boss
-
-### Community challenge · 每周一题
-
-“Let's have a meeting to find out why we have so many meetings.” Can you rewrite it in one sentence that needs no meeting?
-
-“拉个会讨论为什么会这么多。”怎么改成一句不用开会的话？
-
-[Submit a fictional bug · 投稿](https://github.com/itguyvv/distill-your-boss/issues/new/choose)

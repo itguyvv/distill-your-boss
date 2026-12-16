@@ -1,9 +1,7 @@
-# Submit a boss bug · 提交一个领导 BUG
+# Help a rule fail gracefully · 给管理规则找反例
 
-Start with a fictional sentence, a counterexample and one question you would feel comfortable sending. Use [the issue form](https://github.com/itguyvv/distill-your-boss/issues/new/choose). Never include names, chat screenshots, company details or confidential instructions.
+[Open a case](https://github.com/itguyvv/distill-your-boss/issues/new/choose) with a fictional trigger, an action that usually works, an exception and the expected result. No chat logs, names, company policies or access tokens.
 
-先写一句虚构台词、一个不该误报的反例，再写一句自己愿意发出去的追问。请勿附上姓名、聊天截图、公司信息或内部指令。
+Use Node 18+ from the repository root. Run the three test commands in [the evaluation guide](docs/benchmarks.md). Keep rule IDs stable. Test a happy path, an abstention and a negative case. Keep spending authority independent of learned preferences. Check both languages at phone and desktop widths for UI changes. No analytics or external dependencies in the lab.
 
-For a pull request, preserve existing IDs, add examples in both languages to tests/test.js, run `node tests/test.js`, and manually check both layouts if editing the UI. See [design notes](docs/design.md).
-
-提交代码时保留已有编号，在 tests/test.js 补充双语样例并运行测试。修改网页时请检查电脑和手机布局。欢迎贡献新的语言版本。
+请提交虚构场景，包含触发条件、通常做法、反例和预期结果。请勿上传真实消息、身份信息、公司制度或凭据。保持规则编号稳定，至少覆盖成功、转人工和异常路径。管理经验不能扩大权限。网页改动请验证两种语言及手机和桌面布局。

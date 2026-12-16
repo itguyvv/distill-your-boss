@@ -2,10 +2,11 @@
 <html lang="en">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Boss.skill — Distill Your Boss</title>
     <meta
       name="description"
-      content="Lint a work message, get a tactful reply and download an anonymous roast. 蒸馏领导的指令，带走能发的回复。"
+      content="Turn team decisions into a reusable AI management skill. Plan work, check approval limits and learn from exceptions. 蒸馏管理经验、安排团队任务、预审申请、复盘例外。"
     />
     <meta
       property="og:title"
@@ -20,80 +21,55 @@
       http-equiv="Content-Security-Policy"
       content="default-src 'self'; connect-src 'none'; object-src 'none'; img-src 'self' data: blob:; base-uri 'none'; form-action 'none'"
     />
-    <title>Boss.skill — Distill Your Boss</title>
     <link rel="icon" href="assets/boss.png" />
-    <link rel="stylesheet" href="site/style.css" />
-    <script defer src="scripts/rules.js"></script>
-    <script defer src="scripts/playbook.js"></script>
-    <script defer src="scripts/engine.js"></script>
-    <script defer src="site/app.js"></script>
+    <link rel="stylesheet" href="site/lab.css" />
+    <script defer src="scripts/manager.js"></script>
+    <script defer src="site/lab.js"></script>
   </head>
   <body>
     <header>
-      <b>Boss<span>.skill</span></b>
+      <strong>Boss<span>.skill</span></strong>
       <nav>
         <button id="lang">中文</button
-        ><a href="https://github.com/itguyvv/distill-your-boss">★ GitHub ↗</a>
+        ><a
+          id="download"
+          href="https://github.com/itguyvv/distill-your-boss/releases/latest/download/distill-your-boss.zip"
+          >Download</a
+        ><a class="dark" href="https://github.com/itguyvv/distill-your-boss"
+          >★ GitHub ↗</a
+        >
       </nav>
     </header>
     <main>
       <section class="hero">
         <div>
-          <small>OFFICE BUGS DEPT. &nbsp; / &nbsp; 01</small>
-          <h1 id="headline"></h1>
-          <p id="tag"></p>
+          <small id="strap"></small>
+          <h1 id="hero"></h1>
+          <p id="lead"></p>
         </div>
-        <img id="logo" alt="" src="assets/boss.png" />
+        <img src="assets/manager.png" alt="" />
       </section>
-      <section class="desk">
-        <article class="input">
-          <div class="line">
-            <label for="msg" id="label"></label><button id="next"></button>
-          </div>
-          <textarea
-            id="msg"
-            maxlength="12000"
-            spellcheck="false"
-            autocomplete="off"
-          ></textarea>
-          <button class="red" id="run"></button><small id="notice"></small>
-          <section id="patch"></section>
+      <nav id="tabs" aria-label="Workflows"></nav>
+      <section class="lab">
+        <article id="editor">
+          <small id="left"></small>
+          <h2 id="ask"></h2>
+          <div id="fields"></div>
         </article>
-        <article class="receipt" aria-live="polite">
-          <div class="line"><small id="receipt"></small><b id="count"></b></div>
-          <h2 id="title"></h2>
-          <p id="joke"></p>
-          <div id="items"></div>
-          <div class="reply">
-            <small id="sub"></small>
-            <p id="answer"></p>
-            <button id="copy"></button>
-          </div>
+        <article id="paper" aria-live="polite">
+          <div class="line"><small id="right"></small><b id="stamp"></b></div>
+          <h2 id="answer"></h2>
+          <div id="body"></div>
+          <p id="note"></p>
           <div class="actions">
-            <button id="save"></button><button id="skill"></button>
+            <button id="copy"></button><button id="save" class="dark"></button>
           </div>
-          <small id="status" role="status"></small>
         </article>
       </section>
-      <details>
-        <summary id="testLabel"></summary>
-        <label id="lab2" for="hold"></label
-        ><textarea
-          id="hold"
-          maxlength="12000"
-          spellcheck="false"
-          autocomplete="off"
-        ></textarea
-        ><button id="test"></button>
-        <p id="score"></p>
-      </details>
+      <footer>
+        <div id="disclaimer"></div>
+        <a id="office" href="office.html"></a>
+      </footer>
     </main>
-    <footer>
-      <span id="note"></span
-      ><a
-        href="https://github.com/itguyvv/distill-your-boss/issues/new/choose"
-        id="bug"
-      ></a>
-    </footer>
   </body>
 </html>

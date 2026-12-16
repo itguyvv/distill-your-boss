@@ -1,0 +1,25 @@
+{
+  "policy": {
+    "version": "demo-3",
+    "current": true,
+    "limit": 5000,
+    "available": 12000,
+    "remaining": 7000,
+    "categories": [
+      "tools",
+      "compute"
+    ],
+    "currency": "CNY"
+  },
+  "request": {
+    "category": "compute",
+    "currency": "CNY",
+    "amount": 3000,
+    "related": 0,
+    "verified": true,
+    "authorized": true,
+    "unique": true,
+    "splitRisk": false,
+    "evidence": true
+  }
+}

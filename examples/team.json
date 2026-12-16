@@ -1,0 +1,51 @@
+{
+  "role": "Delivery lead",
+  "goal": "Protect customer commitments while limiting interruptions",
+  "events": [
+    {
+      "id": "E1",
+      "trigger": "rush request",
+      "action": "Defer internal reporting first",
+      "outcome": "success"
+    },
+    {
+      "id": "E2",
+      "trigger": "rush request",
+      "action": "Defer internal reporting first",
+      "outcome": "success"
+    },
+    {
+      "id": "E3",
+      "trigger": "release delay",
+      "action": "Ship without review",
+      "outcome": "failure",
+      "exception": "Mandatory quality gate"
+    }
+  ],
+  "tests": [
+    {
+      "id": "H1",
+      "trigger": "rush request",
+      "exception": false,
+      "expect": "Defer internal reporting first"
+    },
+    {
+      "id": "H2",
+      "trigger": "rush request",
+      "exception": true,
+      "expect": null
+    },
+    {
+      "id": "H3",
+      "trigger": "release delay",
+      "exception": false,
+      "expect": null
+    },
+    {
+      "id": "H4",
+      "trigger": "new client",
+      "exception": false,
+      "expect": null
+    }
+  ]
+}

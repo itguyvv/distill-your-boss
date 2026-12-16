@@ -1,0 +1,4 @@
+{
+  "trigger": "rush request",
+  "exception": false
+}

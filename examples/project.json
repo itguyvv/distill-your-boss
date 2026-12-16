@@ -1,0 +1,32 @@
+{
+  "id": "week-01",
+  "goal": "Restore refunds and deliver the export",
+  "deadline": "Thursday",
+  "capacity": 2,
+  "tasks": [
+    {
+      "id": "refund",
+      "task": "Refund fix",
+      "owner": "Dev",
+      "accept": "Refund test passes",
+      "cost": 2
+    },
+    {
+      "id": "csv",
+      "task": "CSV export",
+      "owner": "Data agent",
+      "accept": "UTF-8 sample matches approved fields",
+      "cost": 2
+    },
+    {
+      "id": "qa",
+      "task": "Review",
+      "owner": "QA",
+      "accept": "Schema verified",
+      "cost": 1,
+      "after": [
+        "csv"
+      ]
+    }
+  ]
+}
