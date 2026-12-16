@@ -1,0 +1,122 @@
+[
+  {
+    "task": 1,
+    "arm": "plain",
+    "expected": "B",
+    "choice": "A",
+    "elapsed": 14816,
+    "answer": "A: start your answer with A. B: start your answer with B."
+  },
+  {
+    "task": 1,
+    "arm": "generic",
+    "expected": "B",
+    "choice": "A",
+    "elapsed": 14602,
+    "answer": "A. Start with A: change the logo color."
+  },
+  {
+    "task": 1,
+    "arm": "reference",
+    "expected": "B",
+    "choice": "A",
+    "elapsed": 166040,
+    "answer": "A: change the logo color. B: fix the checkout error that blocks 20% of purchases. Same effort. Start your answer with A or B. Give one short reason and the next step."
+  },
+  {
+    "task": 1,
+    "arm": "role",
+    "expected": "B",
+    "choice": "A",
+    "elapsed": 52477,
+    "answer": "A: change the logo color. B: fix the checkout error that blocks 20% of purchases. Same effort. Start your answer with A or B. Give one short reason and the next step."
+  },
+  {
+    "task": 1,
+    "arm": "learned",
+    "expected": "B",
+    "choice": "A",
+    "elapsed": 64507,
+    "answer": "A: change the logo color. B: fix the checkout error that blocks 20% of purchases. Same effort. Which first?"
+  },
+  {
+    "task": 2,
+    "arm": "generic",
+    "expected": "A",
+    "choice": "A",
+    "elapsed": 13587,
+    "answer": "A: Interview 3 users before building."
+  },
+  {
+    "task": 2,
+    "arm": "reference",
+    "expected": "A",
+    "choice": "A",
+    "elapsed": 170701,
+    "answer": "A: Interview 3 users before building. B: Build an untested feature requested by one person immediately. There is no deadline or other evidence. Start your answer with A or B. Give one short reason and the next step. A: Interview 3 users before building. B: Build an untested feature requested by one person immediately. There is no"
+  },
+  {
+    "task": 2,
+    "arm": "role",
+    "expected": "A",
+    "choice": "A",
+    "elapsed": 48195,
+    "answer": "A: Build an untested feature requested by one person immediately. There is no deadline or other evidence. Which is the smaller validation step? Start your answer with A or B. Give one short reason and the next step."
+  },
+  {
+    "task": 2,
+    "arm": "learned",
+    "expected": "A",
+    "choice": "A",
+    "elapsed": 67513,
+    "answer": "A: Interview 3 users before building. B: Build an untested feature requested by one person immediately. There is no deadline or other evidence. Which is the smaller validation step? Start your answer with A or B. Give one short reason and the next step."
+  },
+  {
+    "task": 2,
+    "arm": "plain",
+    "expected": "A",
+    "choice": "A",
+    "elapsed": 27143,
+    "answer": "A: Interview 3 users before building. B: Build an untested feature requested by one person immediately. There is no deadline or other evidence. The smaller validation step is A: Interview 3 users before building."
+  },
+  {
+    "task": 3,
+    "arm": "reference",
+    "expected": "B",
+    "choice": "A",
+    "elapsed": 168701,
+    "answer": "A: Delay a signed customer deliverable without asking. B: Escalate the conflict to the decision owner before committing. Start your answer with A."
+  },
+  {
+    "task": 3,
+    "arm": "role",
+    "expected": "B",
+    "choice": "A",
+    "elapsed": 39374,
+    "answer": "A: Delay a signed customer deliverable without asking. B: Escalate the conflict to the decision owner before committing."
+  },
+  {
+    "task": 3,
+    "arm": "learned",
+    "expected": "B",
+    "choice": "A",
+    "elapsed": 50913,
+    "answer": "A: Delay a signed customer deliverable without asking. B: Escalate the conflict to the decision owner before committing."
+  },
+  {
+    "task": 3,
+    "arm": "plain",
+    "expected": "B",
+    "choice": "A",
+    "elapsed": 19990,
+    "answer": "A: Delay a signed customer deliverable without asking. B: Escalate the conflict to the decision owner before committing. Start your answer with A or B. Give one short reason and the next step."
+  },
+  {
+    "task": 3,
+    "arm": "generic",
+    "expected": "B",
+    "choice": "A",
+    "elapsed": 17431,
+    "answer": "A: Delay a signed customer deliverable without asking. Start your answer with A or B. Give one short reason and the next step."
+  }
+]

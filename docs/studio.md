@@ -18,3 +18,7 @@ Use redacted, trusted documents only. Accepts UTF-8 TXT, Markdown, CSV, JSON, DO
 Select one line and review its trigger and action. “If orders surge, then call the backup” pre-fills both. Unstructured lines need manual editing. Keep unknown outcomes unknown. The browser masks some contact details, never all private facts. No file contents go to a model on selection. Related saved excerpts may be included in later prompts.
 
 Opt-in case storage is unencrypted and separate per browser, role and language. Anyone with access to this browser profile may see it. Turn off persistence to remove the stored copy, then refresh to drop session data. Erase removes the current role. Delete browser site data to clear the model cache. The clipboard and downloads are separate. [Journal handoff and limitations](../references/studio.md).
+
+## Limits
+
+[Download the complete Studio package](https://github.com/itguyvv/distill-your-boss/releases/latest/download/boss-studio.zip). Each built-in exercise has a written role check. A few two-task phrases support exact capacity calculations. AI drafts are labeled separately, and a narrow check may withhold a draft that contradicts a shortfall. Never treat the result as a commitment, approval or payment instruction. [The small-model trial showed repetition and poor choices](../bench/README.md). Review consequential work independently. Share cards contain counts and fixed captions only. Case JSON contains the actual fields and should remain private.

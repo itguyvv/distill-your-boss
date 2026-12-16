@@ -26,6 +26,8 @@
 2. **带上资料**　从会议纪要、制度或聊天记录选一条，核对场景和实际做法。支持文字 PDF、DOCX、XLSX、TXT、Markdown、CSV 和 JSON。
 3. **教它改口**　输入“上次插单那个建议有问题”，选中原案例，补充结果。成长档案会标出有反例的经验。按需勾选本机保存。
 
+**使用提示**　小模型可能复述问题或选错方案。工时核对与 AI 草稿分开展示。重要决定请交负责人复核。
+
 [使用与隐私](docs/studio.zh-CN.md) · [定制自己的 AI 领导](https://itguyvv.github.io/distill-your-boss/ai.html#zh) · [评测与局限](bench/README.zh-CN.md)
 
 ## 你的工作，哪件事最常等人拍板？

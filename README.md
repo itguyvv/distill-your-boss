@@ -26,6 +26,8 @@ Twice before, the manager postponed an internal recap to deliver on time. This w
 2. **Bring a source.** Review one decision from a meeting, policy or chat. Import text PDFs, DOCX, XLSX, TXT, Markdown, CSV or JSON.
 3. **Correct a call.** Say “That last suggestion about checkout was wrong.” Pick the case, log the outcome and check Growth for disputed advice. Saving in this browser is optional.
 
+**Check important decisions.** Small models can repeat a question or choose the wrong option. Studio shows capacity checks separately from AI drafts.
+
 [Setup and privacy](docs/studio.md) · [Build a custom manager](https://itguyvv.github.io/distill-your-boss/ai.html#en) · [Measurements and limits](bench/README.md)
 
 ## Which decisions keep landing on your desk?

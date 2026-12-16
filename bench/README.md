@@ -4,6 +4,20 @@
 
 **532 paired scenarios** per language. There are 100 hand-written tasks and a systematic matrix of 18 professions × 24 variations. The same case in two languages counts once. A variation checks a constraint such as authority, timing, reversible action, service ownership or a conflicting policy. None of these counts are scores.
 
+## v1.0 observations
+
+**All 15 outputs began with A.** Expected choices were B, A and B. A checkout outage takes priority over a cosmetic change, a small interview comes before an untested build, and a contract conflict needs escalation. Several answers simply echoed both options. On task two the role arm labeled the wrong action A. A matching prefix should not count as a correct decision. On inspection no response combined a correct choice, justification and next action. [All 15 responses and timings](pilot.json).
+
+| Prompt condition | First-letter matches | Median time |
+|---|---:|---:|
+| Plain | 1 / 3 | 20.0 s |
+| Generic management prompt | 1 / 3 | 14.6 s |
+| External prioritization skill | 1 / 3 | 168.7 s |
+| Boss role | 1 / 3 | 48.2 s |
+| Boss role plus cases | 1 / 3 | 64.5 s |
+
+Measured on an Intel Core i7-1185G7 in a shared environment, partly concurrent with browser inference. These timings are illustrative. No independent human panel or field study was run. This pilot does not demonstrate productivity gains or superiority. Studio displays role checks and capacity facts separately from AI drafts. Its narrow conflict filter cannot catch all errors.
+
 ## Pilot design
 
 [trial.mjs](trial.mjs) compares three **separate** product decisions under five prompt conditions on the same small CPU model. It tests text only. No agent tools, retrieval or live approvals. The five inputs are no added role, a generic PM prompt, the complete [external prioritization guide](https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-execution/skills/prioritization-frameworks/SKILL.md), our exported product role and that role with a guide derived from two fictional checkout outcomes. The fifth arm receives extra context deliberately. It tests the potential value of a relevant example, with no weight updates.
