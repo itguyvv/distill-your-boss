@@ -1,6 +1,6 @@
 <div align="center">
 
-[**English**](README.md) · [**简体中文**](README.zh-CN.md)
+[**English**](README.md) · [**Chinese (ZH)**](README.zh-CN.md)
 
 [![Boss.skill — Distill Your Boss. Decision guides, capacity plans, approval checks and a local team board.](assets/cover-en.png)](https://itguyvv.github.io/distill-your-boss/#en)
 
@@ -16,7 +16,20 @@
 
 Built for managers, founders, teammates and the AI agents they supervise. The browser lab works locally with no signup or API key. The optional agent skill handles interviews and free-form reasoning.
 
-## One team. Four decisions.
+## [Build your own manager →](https://itguyvv.github.io/distill-your-boss/#en-roles)
+
+Choose from **18 editable templates across 6 areas** or start from scratch. Set the role, goal, leadership style, trigger, response, exception and decision owner. Export a private SKILL.md. Validate the draft against your own cases before relying on it.
+
+| Area | Starting roles |
+|---|---|
+| Leadership & delivery | General manager, Project manager, AI team lead |
+| Product & engineering | CTO, Engineering manager, Product lead |
+| Commercial & service | Sales director, Customer success lead, Support manager |
+| Content & growth | Content director, Video producer, Growth lead |
+| Operations & supply | Store manager, Production supervisor, Procurement lead |
+| People & finance | People operations lead, Finance manager, Office manager |
+
+## One team. Six ways to help.
 
 | You need to… | What Boss.skill does | Take away |
 |---|---|---|

@@ -1,6 +1,6 @@
-### Why · 改动理由
+### Why
 
-### Example and counterexample · 正例和反例
+### Example and counterexample
 
-- [ ] No real messages or identifiers · 无真实消息或身份信息
-- [ ] Ran all three test suites · 已运行测试
+- [ ] No real messages or identifiers
+- [ ] Ran all four test suites

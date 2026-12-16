@@ -16,6 +16,19 @@
 
 适合企业负责人、团队管理者、创业者、员工，以及需要协调人类与 AI 的团队。网页免注册，本地计算。装进 AI 助手后，还可以做访谈、复盘与汇报演练。
 
+## [塑造自己的领导 →](https://itguyvv.github.io/distill-your-boss/#zh-roles)
+
+从 **6 个方向、18 个岗位模板**中选择，或从空白开始。修改岗位、目标、管理风格、触发条件、建议做法、转交条件和最终决策人，导出 SKILL.md。模板是待验证的设定，不会授予实际权限。
+
+| 方向 | 预设岗位 |
+|---|---|
+| 经营与交付 | 总经理、项目经理、AI 团队负责人 |
+| 产品与研发 | 技术总监、研发经理、产品负责人 |
+| 销售与服务 | 销售总监、客户成功负责人、客服主管 |
+| 内容与增长 | 内容总监、视频制片负责人、增长负责人 |
+| 运营与供应链 | 门店经理、生产主管、采购负责人 |
+| 组织与财务 | 人力资源主管、财务经理、行政经理 |
+
 ## 从交接到复盘，能做这六件事
 
 | 你遇到的事 | 它怎么处理 | 你能带走什么 |
@@ -80,17 +93,17 @@ node scripts/boss.js learn < examples/conflict.json
 node scripts/boss.js decide < examples/request.json
 ```
 
-第一次检查会建议推迟内部周报。记录失败案例后，同样的请求会转人工复核。回滚旧版也不能抹掉新反例。[查看命令与字段说明](references/local.md)。
+第一次检查会建议推迟内部周报。记录失败案例后，同样的请求会转人工复核。回滚旧版也不能抹掉新反例。[查看命令与字段说明](references/local.zh-CN.md)。
 
 ## 使用边界
 
 - **权限由组织授予。** 预审依赖输入的制度与核验结果。工具无法自行验证身份、占用预算、付款或对外发消息。对外承诺、重大人事决定和资金操作由有权人员负责。
 - **经验来自已核对的案例。** 本地按标准化标签聚合记录。自由文本的材料提取交给宿主模型，需要人工核对来源和独立性。
 - **本地数据要保管好。** 网页无分析埋点，不上传输入。托管方可能记录页面访问。宿主模型遵循各自的数据政策。单人本地记录未加密，请放在非公开目录。
-- **测试数据可复现。** [验证报告](docs/benchmarks.md) 区分工程测试与实际业务效果。
+- **测试数据可复现。** [验证报告](docs/benchmarks.zh-CN.md) 区分工程测试与实际业务效果。
 
 ## 继续探索
 
-[管理方法](references/management.md) · [技术设计](docs/design.md) · [命令行与 Agent 接口](references/local.md) · [示例文件](examples/) · [参与贡献](CONTRIBUTING.md) · [MIT 许可](LICENSE)
+[管理方法](references/management.zh-CN.md) · [技术设计](docs/design.zh-CN.md) · [命令行与 Agent 接口](references/local.zh-CN.md) · [示例文件](examples/) · [参与贡献](CONTRIBUTING.zh-CN.md) · [MIT 许可](LICENSE)
 
 **专程来吃瓜的同学请走这边。** [打开职场吐槽机](https://itguyvv.github.io/distill-your-boss/office.html#zh)，旧版 30 条规则和匿名小票还在。如果少开了一次会，欢迎点 Star，或者[提交一个能推翻规则的虚构案例](https://github.com/itguyvv/distill-your-boss/issues/new/choose)。

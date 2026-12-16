@@ -1,21 +1,21 @@
-name: "Break a rule · 提交管理反例"
-description: "A fictional case that changes a decision · 用虚构案例推翻一条经验"
+name: "Break a rule"
+description: "A fictional case that changes a decision"
 title: "[Case] "
 body:
   - type: textarea
     id: trigger
     attributes:
-      label: "Trigger and usual response · 条件与惯例"
-      description: "Fiction only. No records or names. 只用虚构信息。"
+      label: "Trigger and usual response"
+      description: "Fiction only. No records or names."
     validations:
       required: true
   - type: textarea
     id: exception
     attributes:
-      label: "What went wrong? · 这次为什么失效？"
+      label: "What went wrong?"
     validations:
       required: true
   - type: textarea
     id: expected
     attributes:
-      label: "Expected action or escalation · 应该怎么处理或转交？"
+      label: "Expected action or escalation"

@@ -317,7 +317,9 @@ const Manager = (() => {
     const lines = [
       "---",
       "name: team-decision-guide",
-      "description: Review team requests against a local decision history. 用团队经验复核管理请求。",
+      z
+        ? "description: 用团队经验复核管理请求。"
+        : "description: Review team requests against a local decision history.",
       "---",
       "",
       "# " + clean(role),

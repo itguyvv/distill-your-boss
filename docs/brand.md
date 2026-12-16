@@ -1,10 +1,10 @@
 # Boss.skill · Office Bugs Dept.
 
-[Original mascot](../assets/boss.png) · [Handover illustration](../assets/manager.png) · [English cover](../assets/cover-en.png) · [中文封面](../assets/cover-zh.png)
+[Original mascot](../assets/boss.png) · [Handover illustration](../assets/manager.png) · [English cover](../assets/cover-en.png) · [Chinese cover](../assets/cover-zh.png)
 
 The paper manager finally printed a copy of himself. Cream stationery, warm yellow, black ink and a red tie. Keep the joke about process. Keep it out of messages the user may send.
 
-两张插画使用内置 ImageGen 工具生成。第二张以本项目第一张吉祥物为参考，封面文字另行排版。动图来自本地网页实机截屏。
+Both illustrations used the built-in ImageGen tool. The second references the original mascot. Covers use typeset text and demos use actual browser captures.
 
 ## Original prompt
 

@@ -1,5 +1,8 @@
 const M = require("./manager");
+const Roles = require("./roles");
 const commands = [
+  "roles",
+  "create",
   "plan",
   "parse",
   "screen",
@@ -22,6 +25,10 @@ function execute(mode, raw, lang) {
     return M.parse(raw) ?? { status: "needs-structured-input" };
   const data = raw.trim() ? JSON.parse(raw.replace(/^\uFEFF/, "")) : {};
   switch (mode) {
+    case "roles":
+      return Roles.list(lang);
+    case "create":
+      return Roles.create(data, lang);
     case "plan":
       return M.plan(data, lang);
     case "screen":

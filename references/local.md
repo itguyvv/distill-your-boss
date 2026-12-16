@@ -1,11 +1,11 @@
-# Local contract · 本地命令
+# Local contract
 
 From the skill folder, run `node scripts/boss.js MODE`. Use Node 18+ and UTF-8 stdin. Add --zh for Chinese. Pass input via a file or a subprocess stdin API. Never interpolate messages into executable commands. The examples below are fictional.
 
 | Mode | Input and result |
 |---|---|
 | profile, export, replay | examples/team.json → grouped observations, private Markdown skill or held-out results |
-| parse | Short text such as “两项各需两天，团队只剩两个人日” → narrow estimate draft, otherwise needs structured input |
+| parse | Short text such as “Two tasks each take 2 days, only 2 days available” → narrow estimate draft, otherwise needs structured input |
 | plan | examples/project.json → ordered first-fit whole tasks, not an optimal schedule |
 | screen | examples/approval.json → simulation only. Cumulative related spend is checked against the case limit. available and remaining already exclude prior spend |
 | learn | events array inside an object → append observations and derive candidate rules |
@@ -21,7 +21,7 @@ Use the release ZIP or repository for example files. Include role and goal for e
 
 Run from a trusted directory. BOSS_HOME can point at an access-controlled local folder outside any public web root. Default is private/team under the working directory. Operator commands are single-user, local-only. The unencrypted journal contains sensitive inputs. No network action, automatic budget reservation, authentication or tamper-proof audit trail. Store no secrets. A stale writing.lock after a crash requires manual recovery after checking no writer is active. Back up state.json first. Keep operator commands away from untrusted agents. review can be invoked by an operator's scheduler with a fixed BOSS_HOME. It never sends reminders.
 
-学习记录仅保存在受信任的本地环境。候选需两次独立成功、同一处理方法、无失败。例外、冲突和未确认情况交人复核。发布需要明确确认、当前基线和独立正反测试。回滚不删除新反例。审批只计算假设条件，不会动用资金。导出的档案可能含私有案例，请先人工审查。
+
 
 ## Continuous use and integrations
 
@@ -30,3 +30,7 @@ Run `node scripts/worker.js < examples/events.jsonl` for a local bridge demonstr
 Run `node scripts/digest.js 3600` to print a review now and hourly until stopped. For a one-shot review use `node scripts/digest.js 3600 --once`. Give the process an explicit BOSS_HOME and a private output sink. It never installs a system service.
 
 Before publish, supply a matching successful example and a separate exception case with expect=null for every eligible trigger. Use exactly the same trigger spelling as the source case. For a fresh demonstration run in Git Bash, choose a private directory with `export BOSS_HOME="$(mktemp -d)"`. Reusing sample IDs in a production journal may pollute its history.
+
+## Role builder
+
+Run node scripts/boss.js roles to list the 18 templates. Pipe examples/manager.json to the create command to customize a preset. Omit id or set it to custom and supply all seven fields to start from scratch. Use --zh for Chinese defaults. Outputs are editable advisory drafts. User-provided fields retain their language. For multiple installations give each guide its own unique folder and matching frontmatter name.

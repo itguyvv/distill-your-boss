@@ -45,7 +45,8 @@ function set(id, en, cn) {
 function render() {
   document.documentElement.lang = language();
   document.title = t("Distill Your Boss", "蒸馏你的领导") + " · Boss.skill";
-  set("lang", "中文", "English");
+  set("lang", "ZH", "EN");
+  $("lang").title = t("Switch to Chinese", "切换到英文");
   set("headline", "Distill Your ", "蒸馏你的");
   const accent = document.createElement("span");
   accent.textContent = t("Boss.", "领导。");

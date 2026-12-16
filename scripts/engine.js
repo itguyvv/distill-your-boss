@@ -85,7 +85,9 @@ function compile(profile, lang) {
   return [
     "---",
     "name: brief-review",
-    "description: Review a work request and ask for missing decisions. 检查工作安排中的待确认事项。",
+    zh
+      ? "description: 检查工作安排中的待确认事项。"
+      : "description: Review a work request and ask for missing decisions.",
     "---",
     "",
     zh ? "# 工作指令复核" : "# Review a brief",

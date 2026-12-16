@@ -5,11 +5,13 @@ let zh =
   (!location.hash.includes("en") && navigator.language.startsWith("zh"));
 const t = (en, cn) => (zh ? cn : en);
 const lang = () => t("en", "zh");
-let tab = 0,
+let tab = location.hash.includes("roles") ? 4 : 0,
   file = "",
   copy = "";
 const values = new Map();
-const cacheKey = (id) => lang() + tab + id;
+const chosen = { en: 1, zh: 1 };
+const cacheKey = (id) =>
+  lang() + tab + (tab === 4 ? chosen[lang()] + "/" : "") + id;
 function create(tag, label, parent) {
   const item = document.createElement(tag);
   item.textContent = label;
@@ -46,7 +48,12 @@ const v = (id) => el(id).value;
 const num = (id) => Number(v(id));
 function render() {
   document.documentElement.lang = lang();
-  put("lang", t("中文", "English"));
+  put("lang", t("ZH", "EN"));
+  el("lang").title = t("Switch to Chinese", "切换到英文");
+  document.title = t(
+    "Boss.skill — Distill Your Boss",
+    "Boss.skill — 蒸馏你的领导",
+  );
   put("download", t("Get skill", "下载技能"));
   put(
     "strap",
@@ -72,20 +79,57 @@ function render() {
   el("office").href = "office.html#" + lang();
   el("tabs").replaceChildren();
   const names = zh
-    ? ["蒸馏经验", "团队排期", "审批预审", "向上管理"]
-    : ["Distill decisions", "Plan work", "Screen spend", "Manage up"];
+    ? ["蒸馏经验", "团队排期", "审批预审", "向上管理", "塑造领导"]
+    : [
+        "Distill decisions",
+        "Plan work",
+        "Screen spend",
+        "Manage up",
+        "Build a manager",
+      ];
   names.forEach((name, i) => {
     const button = create("button", "0" + (i + 1) + "   " + name, el("tabs"));
     button.setAttribute("aria-pressed", tab === i);
     button.onclick = () => {
       tab = i;
+      location.hash = lang() + (tab === 4 ? "-roles" : "");
       render();
     };
   });
   put("left", t("INPUT   /   EDIT THE EXAMPLE", "输入   /   可编辑样例"));
   put("right", t("DECISION BRIEF", "决策单"));
   el("fields").replaceChildren();
-  if (tab === 0) {
+  if (tab === 4) {
+    put("left", t("ROLE STUDIO  /  18 TEMPLATES", "领导工作室  /  18 个模板"));
+    put("right", t("ROLE PREVIEW", "角色预览"));
+    put("ask", t("Who should run the team?", "你想塑造怎样的领导？"));
+    const all = Roles.list(lang());
+    const idx = chosen[lang()];
+    const wrap = create(
+      "label",
+      t("Pick a starting point", "选择岗位起点"),
+      el("fields"),
+    );
+    const sel = create("select", "", wrap);
+    sel.id = "preset";
+    create("option", t("Start from scratch", "从空白开始"), sel).value = -1;
+    let group;
+    all.forEach((r, i) => {
+      if (group?.label !== r.group) {
+        group = create("optgroup", "", sel);
+        group.label = r.group;
+      }
+      create("option", r.role, group).value = i;
+    });
+    sel.value = idx;
+    sel.onchange = () => {
+      chosen[lang()] = Number(sel.value);
+      render();
+    };
+    Roles.keys.forEach((k, i) =>
+      field(k, Roles.labels[lang()][i], all[idx]?.[k] || ""),
+    );
+  } else if (tab === 0) {
     put(
       "ask",
       t(
@@ -196,7 +240,7 @@ function update() {
   put("copy", t("Copy brief", "复制摘要"));
   put(
     "save",
-    tab === 0
+    tab === 0 || tab === 4
       ? t("↓ SKILL.md", "↓ 导出 SKILL.md")
       : t("↓ Decision JSON", "↓ 导出决策单"),
   );
@@ -207,7 +251,28 @@ function update() {
   let result,
     good = false;
   try {
-    if (tab === 0) {
+    if (tab === 4) {
+      const r = Object.fromEntries(Roles.keys.map((k) => [k, v(k)]));
+      r.id = Roles.list(lang())[chosen[lang()]]?.id || "custom";
+      put("stamp", t("DRAFT", "草稿"));
+      put("answer", r.role || t("Your manager", "你的领导"));
+      for (const [i, key] of Roles.keys.entries())
+        if (i) line(Roles.labels[lang()][i] + " · " + (r[key] || "—"));
+      put(
+        "note",
+        t(
+          "A proposed style, not proven experience. Review before use. Your export includes all seven fields and grants no authority.",
+          "仅为角色设定，尚未经历史验证。导出包含全部七项，不授予实际权限。",
+        ),
+      );
+      try {
+        file = Roles.create(r, lang());
+      } catch (err) {
+        put("note", err.message);
+        for (const id of ["copy", "save"]) el(id).disabled = true;
+        return;
+      }
+    } else if (tab === 0) {
       const events = v("cases")
         .split("\n")
         .filter((s) => s.trim())
@@ -426,13 +491,13 @@ el("save").onclick = () => {
   a.href = URL.createObjectURL(
     new Blob([file], { type: "text/plain;charset=utf-8" }),
   );
-  a.download = tab === 0 ? "SKILL.md" : "decision.json";
+  a.download = tab === 0 || tab === 4 ? "SKILL.md" : "decision.json";
   a.click();
   setTimeout(() => URL.revokeObjectURL(a.href), 30000);
 };
 el("lang").onclick = () => {
   zh = !zh;
-  location.hash = lang();
+  location.hash = lang() + (tab === 4 ? "-roles" : "");
   render();
 };
 render();
