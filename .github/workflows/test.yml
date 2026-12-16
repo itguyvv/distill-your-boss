@@ -21,3 +21,4 @@ jobs:
       - run: node tests/roles.js
       - run: node --check site/app.js
       - run: node --check site/lab.js
+      - run: node --check site/tour.js

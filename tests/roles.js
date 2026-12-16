@@ -6,6 +6,25 @@ for (const lang of ["en", "zh"]) {
   const list = roles.list(lang);
   assert.equal(new Set(list.map((x) => x.group)).size, 6);
   assert.equal(new Set(list.map((x) => x.id)).size, 18);
+  const readme = fs.readFileSync(
+    lang === "zh" ? "README.zh-CN.md" : "README.md",
+    "utf8",
+  );
+  for (const role of list) {
+    assert.ok(readme.includes("#" + lang + "-roles-" + role.id + ")"), role.id);
+  }
+  for (const section of [
+    "plan",
+    "reply",
+    "distill",
+    "screen",
+    "roles-custom",
+  ]) {
+    assert.ok(readme.includes("#" + lang + "-" + section + ")"), section);
+  }
+  assert.ok(!readme.includes("```"));
+  for (const match of readme.matchAll(/\]\((assets\/[^)]+)\)/g))
+    assert.ok(fs.existsSync(match[1]));
   for (const item of list) {
     const draft = roles.create({ id: item.id }, lang);
     for (const key of roles.keys) assert.ok(draft.includes(item[key]));

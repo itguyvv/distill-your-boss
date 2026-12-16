@@ -1,107 +1,81 @@
-<div align="center">
+**English**　·　[Chinese (ZH)](README.zh-CN.md)
 
-[**English**](README.md) · [**Chinese (ZH)**](README.zh-CN.md)
+[![Boss.skill — Distill Your Boss. Turn your judgment into an AI skill your team can use while you’re away.](assets/cover-en.png)](https://itguyvv.github.io/distill-your-boss/#en)
 
-[![Boss.skill — Distill Your Boss. Decision guides, capacity plans, approval checks and a local team board.](assets/cover-en.png)](https://itguyvv.github.io/distill-your-boss/#en)
+**[▶ Try the two-click demo](https://itguyvv.github.io/distill-your-boss/#en)　 ·　[Pick one of 18 roles](https://itguyvv.github.io/distill-your-boss/#en-roles)　 ·　[Get the AI skill ↓](https://github.com/itguyvv/distill-your-boss/releases/latest/download/distill-your-boss.zip)**
 
-**[Try the interactive lab ↗](https://itguyvv.github.io/distill-your-boss/#en)　·　[Download the skill ↓](https://github.com/itguyvv/distill-your-boss/releases/latest/download/distill-your-boss.zip)　·　[Watch 18 seconds ▶](https://github.com/itguyvv/distill-your-boss/releases/latest/download/boss-en.mp4)**
+> Everyone was asked to turn their job into an AI skill.<br>
+> Sure. Boss, you first.
 
-[![CI](https://github.com/itguyvv/distill-your-boss/actions/workflows/test.yml/badge.svg)](https://github.com/itguyvv/distill-your-boss/actions/workflows/test.yml) [![Release](https://img.shields.io/github/v/release/itguyvv/distill-your-boss?color=c53818)](https://github.com/itguyvv/distill-your-boss/releases/latest) [![License](https://img.shields.io/badge/license-MIT-176c52)](LICENSE)
+**Boss.skill turns “we need to ask the boss” into a handover guide.** Bring a few past decisions. Capture what usually works, when to stop and who has the final say. Share the guide with a teammate or use it in your AI assistant.
 
-</div>
+## The boss is on vacation. A rush order just landed.
 
-# Boss.skill
+Twice before, the manager postponed an internal recap to deliver on time. This week the report is a regulatory filing. Would you make the same call?
 
-**What would stop moving if you took Friday off?** Give Boss.skill two decisions that worked and one that went wrong. Get a handover guide that tells the team what to try, when to stop and who still needs to decide.
+[![The live demo turns two successes into a tentative rule. A missed filing pauses the recommendation.](assets/demo-en.gif)](https://itguyvv.github.io/distill-your-boss/#en)
 
-Built for managers, founders, teammates and the AI agents they supervise. The browser lab works locally with no signup or API key. The optional agent skill handles interviews and free-form reasoning.
+[**Try it yourself →**](https://itguyvv.github.io/distill-your-boss/#en) Click **Distill these two decisions**, then **Add the missed filing**. Download the resulting handover skill without filling out a form.
 
-## [Build your own manager →](https://itguyvv.github.io/distill-your-boss/#en-roles)
+**The browser demo uses local rules. No model calls or input uploads.** For an interview, free-form notes or a rehearsal, [use the skill in your AI assistant](#let-your-ai-assistant-interview-you).
 
-Choose from **18 editable templates across 6 areas** or start from scratch. Set the role, goal, leadership style, trigger, response, exception and decision owner. Export a private SKILL.md. Validate the draft against your own cases before relying on it.
+## Which decisions keep landing on your desk?
 
-| Area | Starting roles |
-|---|---|
-| Leadership & delivery | General manager, Project manager, AI team lead |
-| Product & engineering | CTO, Engineering manager, Product lead |
-| Commercial & service | Sales director, Customer success lead, Support manager |
-| Content & growth | Content director, Video producer, Growth lead |
-| Operations & supply | Store manager, Production supervisor, Procurement lead |
-| People & finance | People operations lead, Finance manager, Office manager |
+**Six areas. Eighteen editable templates.** Select any role below to open its draft.
 
-## One team. Six ways to help.
+| Area | Manager templates | A decision to explore |
+| --- | --- | --- |
+| 🏢 **Leadership & delivery** | [General manager](https://itguyvv.github.io/distill-your-boss/#en-roles-general-manager) · [Project manager](https://itguyvv.github.io/distill-your-boss/#en-roles-project) · [AI team lead](https://itguyvv.github.io/distill-your-boss/#en-roles-ai-team) | What moves when a rush order arrives? |
+| 💻 **Product & engineering** | [CTO](https://itguyvv.github.io/distill-your-boss/#en-roles-cto) · [Engineering manager](https://itguyvv.github.io/distill-your-boss/#en-roles-engineering) · [Product lead](https://itguyvv.github.io/distill-your-boss/#en-roles-product) | What can ship if a dependency slips? |
+| 📈 **Sales & service** | [Sales director](https://itguyvv.github.io/distill-your-boss/#en-roles-sales) · [Customer success lead](https://itguyvv.github.io/distill-your-boss/#en-roles-success) · [Support manager](https://itguyvv.github.io/distill-your-boss/#en-roles-support) | Who signs off on a discount? |
+| 🎬 **Content & growth** | [Content director](https://itguyvv.github.io/distill-your-boss/#en-roles-content) · [Video producer](https://itguyvv.github.io/distill-your-boss/#en-roles-video) · [Growth lead](https://itguyvv.github.io/distill-your-boss/#en-roles-growth) | Can a late recut fit the schedule? |
+| 🏭 **Operations & supply** | [Store manager](https://itguyvv.github.io/distill-your-boss/#en-roles-store) · [Production supervisor](https://itguyvv.github.io/distill-your-boss/#en-roles-production) · [Procurement lead](https://itguyvv.github.io/distill-your-boss/#en-roles-procurement) | Which batch can start without the late parts? |
+| 💰 **People & finance** | [People operations lead](https://itguyvv.github.io/distill-your-boss/#en-roles-people) · [Finance manager](https://itguyvv.github.io/distill-your-boss/#en-roles-finance) · [Office manager](https://itguyvv.github.io/distill-your-boss/#en-roles-admin) | Do these requests exceed the limit together? |
 
-| You need to… | What Boss.skill does | Take away |
-|---|---|---|
-| Hand over your role | Groups outcomes, points to sources and flags exceptions | A reusable **SKILL.md** |
-| Fit a rush order into the week | Checks capacity and dependencies in priority order | Work cards, held tasks and a trade-off |
-| Review a purchase | Combines related spend and checks evidence against supplied limits | A reasoned **simulation**, never a payment |
-| Push back without a fight | Explains the shortfall and proposes a choice | A reply you can edit and send |
-| Keep work moving | Tracks a local human/agent task board and checks completion evidence | A periodic review and JSON events |
-| Change your mind | Replays held-out cases, versions rules and pauses disputed advice | History, diff and rollback |
+**[＋ Start from scratch](https://itguyvv.github.io/distill-your-boss/#en-roles-custom)**
 
-[![Live playground walkthrough. A counterexample pauses a rule, two days go missing and a purchase gets escalated.](assets/demo-en.gif)](https://itguyvv.github.io/distill-your-boss/#en)
+Running a small video studio? Define your own showrunner. Edit the role, goal, leadership style, trigger, default response, exception and decision owner. Check the draft against real outcomes before relying on it.
 
-**Try breaking it.** [Open the lab](https://itguyvv.github.io/distill-your-boss/#en) and click **Add a failed case**. The suggestion disappears. A manager who changes their mind when the facts change. Imagine that.
+<details>
+<summary><b>🎬 See how a video producer handles a last-minute recut</b></summary>
 
-## The Thursday test
+[![The video producer estimates the extra edit and escalates changes to rights or client sign-off.](assets/studio-en.png)](https://itguyvv.github.io/distill-your-boss/#en-roles-video)
 
-> “Keep Thursday’s refund fix. Squeeze in CSV export too.”
+[Open this template →](https://itguyvv.github.io/distill-your-boss/#en-roles-video)
 
-Each needs two person-days. Only two are available. The original phrase checker missed this conflict. The planner makes the trade-off visible.
+</details>
 
-```diff
-+ A   Refund fix     2 days   proposed
-- B   CSV export     2 days   needs a decision
-```
+## “I need both by Thursday.” What do you say?
 
-**Draft reply** — “We have two person-days for four days of work. Can we keep refunds on Thursday and move export, or add two person-days of parallel help?”
+[![Two jobs, four days of work, two days available. Keep the refund fix on Thursday and ask to move export or add help.](assets/trade-en.png)](https://itguyvv.github.io/distill-your-boss/#en-reply)
 
-## Start in a minute
+[**Change the estimates and draft your own reply →**](https://itguyvv.github.io/distill-your-boss/#en-reply)
 
-**Browser** · [Use fictional cases](https://itguyvv.github.io/distill-your-boss/#en). Edit a decision, drag capacity or add related spend. The lab resets on refresh. Downloads may contain your inputs.
+| What you need | Try it | Take away |
+| --- | --- | --- |
+| 🧠 Hand over a recurring decision | [Distill decisions](https://itguyvv.github.io/distill-your-boss/#en-distill) | A guide with positive and negative outcomes |
+| 📅 Fit work into the week | [Plan work](https://itguyvv.github.io/distill-your-boss/#en-plan) | A capacity gap and a proposed trade-off |
+| 🧾 Check a purchase | [Screen spend](https://itguyvv.github.io/distill-your-boss/#en-screen) | Related spend, budget checks and reasons to escalate |
+| 💬 Ask for more time or help | [Manage up](https://itguyvv.github.io/distill-your-boss/#en-reply) | A reply you can copy and edit |
+| 🧑‍💼 Design a management role | [Build a manager](https://itguyvv.github.io/distill-your-boss/#en-roles) | A portable role guide |
+| 🥚 Take a break | [Roast a memo](https://itguyvv.github.io/distill-your-boss/office.html#en) | An anonymous joke and a serious reply |
 
-**Agent** · [Get the ZIP](https://github.com/itguyvv/distill-your-boss/releases/latest/download/distill-your-boss.zip). Extract the entire `distill-your-boss` folder into your skills directory, such as `~/.codex/skills/` or `~/.claude/skills/`. Start a fresh session. Try one of these prompts.
+## Let your AI assistant interview you
 
-> Use distill-your-boss to interview me about the decisions people wait for when I'm away. Build a handover guide. Ask for a counterexample.
->
-> Plan next week for one developer and one data agent. Preserve existing commitments. List who needs to approve each change.
+1. [Download the full skill](https://github.com/itguyvv/distill-your-boss/releases/latest/download/distill-your-boss.zip). Extract the **distill-your-boss** folder into your assistant’s skills directory. [Installation guide](docs/start.md)
+2. Start a fresh chat and try the prompt below. Redact your materials first.
+3. Review the proposed rules and exceptions before sharing the handover.
 
-**Terminal** · Node.js 18+ with no package installation. Commands below use a POSIX shell or Git Bash.
+> Use distill-your-boss to interview me. Ask which decision my team waits for when I'm away. Ask one question at a time. Get two examples that worked and one that failed. Draft a guide that says when to proceed, when to stop and who should decide.
 
-```bash
-git clone https://github.com/itguyvv/distill-your-boss.git
-cd distill-your-boss
-node scripts/boss.js profile < examples/team.json
-node scripts/boss.js plan < examples/project.json
-node scripts/boss.js screen < examples/approval.json
-node scripts/boss.js replay < examples/team.json
-```
+**Which download?** The full package teaches your assistant to conduct interviews, plan work and review outcomes. The SKILL.md you export from the lab contains just the role or case guide you created.
 
-## See it learn, then disagree
+## Running it with a team
 
-In an empty demo workspace, the following commands update a **local** journal. Use a fresh `BOSS_HOME` for each run. The sample confirmation file approves a fictional advisory snapshot only.
+The local tools can track tasks for people and agents, check dependencies, issue periodic summaries, replay cases and roll back rules. New evidence can suspend old advice. An operator confirms each release. **A guide carries judgment, never authority.** The purchase simulation cannot verify identity, move funds or send messages.
 
-```bash
-node scripts/boss.js learn < examples/team.json
-node scripts/boss.js diff
-node scripts/boss.js publish < examples/publish.json
-node scripts/boss.js decide < examples/request.json
-node scripts/boss.js learn < examples/conflict.json
-node scripts/boss.js decide < examples/request.json
-```
+[Setup and CLI](docs/start.md) · [Field manual](references/management.md) · [Architecture](docs/design.md) · [100 management scenarios](docs/cases.md) · [Evaluation](docs/benchmarks.md) · [18-second trailer](https://github.com/itguyvv/distill-your-boss/releases/latest/download/boss-en.mp4)
 
-The first decision suggests deferring an internal recap. One negative outcome later, it routes the same request to review. Replaying an older version cannot erase the new evidence. [Read the command contract](references/local.md).
+**Which shortcut failed the moment the context changed?** [Submit a fictional counterexample](https://github.com/itguyvv/distill-your-boss/issues/new/choose). Leave real company messages out of it.
 
-## Where the boundaries are
-
-- **No implied authority.** Eligibility uses supplied fields. The tool does not verify identity, reserve budgets, pay invoices or send messages. Keep people in charge of commitments, employment matters and payments.
-- **No hidden model.** Local code groups structured events by normalized labels. Your host model can extract cases from redacted notes. Verify the extraction and the independence of each case.
-- **Private by default.** The lab has no analytics or input uploads. A hosting provider can log page requests. Agent hosts follow their own policies. Keep the unencrypted single-operator journal outside any web root.
-- **No invented accuracy.** [See reproducible checks](docs/benchmarks.md), including limitations and counterexamples.
-
-## Explore
-
-[Management manual](references/management.md) · [Architecture](docs/design.md) · [CLI and agent bridge](references/local.md) · [Sample cases](examples/) · [Contribute](CONTRIBUTING.md) · [MIT](LICENSE)
-
-**Still here for the joke?** [Roast a fictional memo](https://itguyvv.github.io/distill-your-boss/office.html#en). The original 30 checks and anonymous receipt live on. If the handover saved you a meeting, star the repo or [submit a case that breaks a rule](https://github.com/itguyvv/distill-your-boss/issues/new/choose).
+[![CI](https://github.com/itguyvv/distill-your-boss/actions/workflows/test.yml/badge.svg)](https://github.com/itguyvv/distill-your-boss/actions/workflows/test.yml) [![Release](https://img.shields.io/github/v/release/itguyvv/distill-your-boss?color=c53818)](https://github.com/itguyvv/distill-your-boss/releases/latest) [![MIT](https://img.shields.io/badge/license-MIT-176c52)](LICENSE)
