@@ -1,33 +1,58 @@
-# Boss.skill · 蒸馏你的领导
+# Boss.skill · Distill Your Boss
 
-**领导也是员工，凭什么不能被蒸馏？**
+[简体中文](README.zh-CN.md) · [**Try it in your browser →**](https://itguyvv.github.io/distill-your-boss/#en) · [Download the skill](https://github.com/itguyvv/distill-your-boss/releases/latest/download/distill-your-boss.zip) · [18s trailer](https://github.com/itguyvv/distill-your-boss/releases/latest/download/boss-en.mp4)
 
-公司要求把工作经验写成 AI 技能。我们从管理层开始，第一步是给领导的指令跑一次检查。
+> **Company memo**　Everyone must turn their job into an AI skill.<br>
+> **Me**　Sure. Boss, you first.
 
-## 一句话能查出多少问题？
+Paste a work request. Get a joke for yourself, a question for your manager and a reusable skill for the next time someone says “just a quick fix”.
 
-> 这个很简单，今天下班前搞定。其他任务也不能耽误。
+[![Five fictional office messages checked by Boss.skill](assets/demo-en.gif)](https://itguyvv.github.io/distill-your-boss/#en)
 
-```text
-FAIL  B001  “这个”具体要交付什么？
-FAIL  B002  工期已经定了，工作量谁估的？
-FAIL  B003  如果任务冲突，谁来决定先做哪件？
+### Friday, 5:58 PM
 
-检查结束。发现 3 个问题，新增可用人手 0 名。
+> This is easy. I need it by EOD. Nothing else can slip.
+
+```diff
+- B001   Invisible estimate
+- B002   Deadline first
+- B005   No trade-off
++ What can move if the two deadlines collide?
 ```
 
-换成能执行的安排，可能是这样。
+**The Deadline Magician** · The estimate is still loading. The deadline has shipped.
 
-> 今天先做订单导出，只需支持当前页 CSV。请在下午两点前估一下工期。如果和退款修复冲突，优先修退款，我来和运营确认导出功能的新交期。
+[Try a different boss](https://itguyvv.github.io/distill-your-boss/#en) with ten fictional examples. The PNG receipt contains only preset text, codes and the project address. Share the receipt. Leave the work chat out of it.
 
-## 第一版计划
+### Run locally
 
-- **蒸馏**　从脱敏案例中提取管理规则，保留依据和例外。
-- **检查**　逐句指出缺少的决策，给出可以直接追问的问题。
-- **测试**　换一个场景复测，看看同一条管理规则什么时候会失效。
+No API key, npm install or account. Use Node.js 18+ and UTF-8 input.
 
-项目刚刚启动。以上为虚构示例，尚无可安装版本。
+```sh
+git clone https://github.com/itguyvv/distill-your-boss.git
+cd distill-your-boss
+node scripts/boss.js lint < examples/en.txt
+node scripts/boss.js fix < examples/en.txt
+node scripts/boss.js test < examples/replay.txt
+node tests/test.js
+```
 
-## 案例与隐私
+### Give your agent the skill
 
-请用虚构或充分脱敏的案例。原始材料放在本地 `private/` 目录，提交前检查暂存区。请勿在 Issue 或 PR 中粘贴内部聊天记录、客户资料或访问凭据。
+[Download the ZIP](https://github.com/itguyvv/distill-your-boss/releases/latest/download/distill-your-boss.zip). Extract the **distill-your-boss** folder into your agent’s skills directory, for example `~/.codex/skills/` or `~/.claude/skills/`. Start a fresh session. Ask “Use distill-your-boss to check this request and draft a reply.” The slash names below are conversational shortcuts in the skill. Hosts may expose different commands.
+
+| Ask the agent | CLI mode | What you get locally |
+|---|---|---|
+| /distill-boss | distill | A reusable brief-review SKILL.md with relevant questions and methods |
+| /boss-lint | lint | Matched phrases and source line numbers |
+| /boss-fix | fix | Up to three questions you can paste into chat |
+| /boss-test | test | Repeated and new flags on a second sample |
+| /boss-report | report | A fictional title, joke and rule codes |
+
+One message per line. Separate replay samples with a line containing only `---`. Use `--json` for data or `--zh` for Chinese. Save generated skills in **another** folder to keep this project's SKILL.md intact.
+
+### How it works
+
+30 bilingual phrase checks feed ten management playbooks. The web app and CLI run the same local JavaScript. No analytics, uploads or model calls in the analyzer. Hosting providers may log page requests. An AI host follows its own data policy. Redact first.
+
+A hit is a reason to ask a question. The matcher can miss paraphrases, irony or context. No match proves nothing about quality. We don't score people or predict job losses. [Architecture and tests](docs/design.md) · [Contribute a fictional case](CONTRIBUTING.md) · [MIT](LICENSE)

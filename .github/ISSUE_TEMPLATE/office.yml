@@ -1,0 +1,21 @@
+name: "Office bug · 领导 BUG"
+description: "One fictional line and a better question · 一句虚构台词和一个更好的问题"
+title: "[Office bug] "
+body:
+  - type: textarea
+    id: line
+    attributes:
+      label: "Fictional message · 虚构台词"
+      description: "No real messages, names or screenshots. 请勿上传真实记录、姓名或截图。"
+    validations:
+      required: true
+  - type: textarea
+    id: question
+    attributes:
+      label: "What decision is missing? · 还缺哪个决定？"
+    validations:
+      required: true
+  - type: textarea
+    id: negative
+    attributes:
+      label: "When should we ignore it? · 哪种情况不该命中？"
