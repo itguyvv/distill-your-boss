@@ -2,7 +2,9 @@
 
 [![Boss.skill — 领导天天催我们把自己蒸馏成 AI 员工。 于是，我们先把领导蒸馏了。 要焦虑，大家一起焦虑。](assets/cover-zh.png)](https://itguyvv.github.io/distill-your-boss/#zh)
 
-> **领导天天催我们把自己蒸馏成 AI 员工。于是，我们先把领导蒸馏了。** 要焦虑，大家一起焦虑。
+> **领导天天催我们把自己蒸馏成 AI 员工。于是，我们先把领导蒸馏了。**<br>
+> 领导试了五分钟：“能再蒸一个我吗？周一两个会撞了。”<br>
+> **要焦虑，大家一起焦虑。**
 
 **[▶ 点两下，体验领导改口](https://itguyvv.github.io/distill-your-boss/#zh)　 ·　[访谈生成我的 AI 领导](https://itguyvv.github.io/distill-your-boss/ai.html#zh)　 ·　[下载 AI 技能包 ↓](https://github.com/itguyvv/distill-your-boss/releases/latest/download/distill-your-boss.zip)**
 
@@ -68,6 +70,14 @@
 > 用 distill-your-boss 采访我。先问我休假时团队最容易卡在哪个决定上，一次问一个问题。请我讲两次做对的经历和一次翻车的经历。最后写一份交接指南，列出能照办的条件、必须停下来的例外，以及该找谁拍板。
 
 **两个下载有什么区别？** 完整技能包让助手具备采访、排期和复盘的工作流程。网页导出的 SKILL.md 只包含你这次整理的岗位或案例指南。
+
+## 它能记住上周的教训吗？
+
+> “上次照你说的做，货到了，监管月报却逾期了。记住这次失败。以后遇到普通周报、监管月报和没说清的报表，分别怎么处理？”
+
+完整技能可以在本机保留案例。收到反例后暂停旧建议，确认场景差异后用原案例重新分组。复测通过、负责人确认后，**普通周报可建议顺延，监管月报转交，没说清的先问**。网页体验刷新后重置。
+
+[跟着案例跑一次 →](references/learning.zh-CN.md) · [查看测试和局限](docs/audit.zh-CN.md)
 
 ## 给准备在团队里使用的人
 

@@ -1,6 +1,6 @@
 ---
 name: distill-your-boss
-description: "Turn management cases into a portable decision guide. Use for a manager handover, delegated work, task allocation, approvals, upward communication, decision rehearsal, retrospectives and human/AI teams."
+description: "Turn management cases into a portable decision guide. Use for a manager handover, delegated work, task allocation, approvals, upward communication, decision rehearsal, corrections to past advice, learning from outcomes and human/AI teams."
 ---
 
 # Boss.skill
@@ -21,6 +21,14 @@ Choose the smallest workflow that solves the request. Commands below are convers
 4. **/manage-up, /boss-simulate, /boss-reply** — Separate fact from inferred intent. Draft one respectful message with a concrete option, a trade-off and one decision question. Retain existing commitments. For rehearsal simulate the toughest plausible objection, label it hypothetical and give a defensible answer. Never attribute invented statements to a real person.
 5. **/boss-learn, /boss-bench** — Compare the expected and observed outcome, extract a candidate exception or rule, and test on held-out cases including a refusal. Use the local contract for versioning. Never promote rules or write data without the operator's request. Review failed and contrary evidence first. Show the diff and rollback target. No change in spending authority.
 6. **/boss-lint, /boss-fix, /boss-report, /boss-test** — Optional office satire. Run the corresponding legacy mode. Discard findings resolved by context. A public receipt may include only generic jokes, counts and codes. Never score a person.
+
+## Learn from the work
+
+When someone reports what happened, check the relevant prior decision and its actual result. Ask which constraint changed. With an authorized local journal, use review and diff on return, and decide before reusing an old rule. Use the same trusted BOSS_HOME across sessions. Never assume that the standalone guide or browser demo has memory.
+
+- Offer a short receipt with the prior suggestion, actual action, observed outcome, source ID and next check. Learn only on request. Record failed advice under the original trigger so a broader rule cannot silently survive under another spelling. Never turn simulated outcomes or completed tasks into successes.
+- For mixed results, inspect the evidence with the operator. If a verifiable fact separates the cases, propose refine using the original IDs. Leave ambiguity under review. Require explicit confirmation before applying a split or publishing. Use the [learning walkthrough](references/learning.md). For an approved team handover use handover to export only currently supported advice. Mark it as a static snapshot and redact sensitive trigger or action text before sharing.
+- End with what changed, what still escalates, and which outcome would change the recommendation next. Only say a change persisted after verifying it from the journal.
 
 ## Completion check
 

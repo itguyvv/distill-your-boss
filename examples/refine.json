@@ -1,0 +1,10 @@
+{
+  "base": 1,
+  "confirm": true,
+  "trigger": "rush request",
+  "reason": "E1 and E2 involved movable internal reports. E4 had a fixed filing deadline.",
+  "groups": [
+    {"trigger": "rush / flexible internal report", "ids": ["E1", "E2"]},
+    {"trigger": "rush / mandatory filing", "ids": ["E4"]}
+  ]
+}

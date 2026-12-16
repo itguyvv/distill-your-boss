@@ -317,3 +317,17 @@ body:not(.home) .hero {
     line-height: 1.42;
   }
 }
+
+#split {
+  background: var(--warm);
+  margin-top: 12px;
+}
+#shareStory {
+  border: 0;
+  background: none;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+#resultHelp {
+  overflow-wrap: anywhere;
+}

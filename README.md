@@ -2,7 +2,9 @@
 
 [![Boss.skill — Management wanted AI employees. So we automated management first. Job anxiety is a team sport.](assets/cover-en.png)](https://itguyvv.github.io/distill-your-boss/#en)
 
-> **Management wanted AI employees. So we automated management first.** Job anxiety is a team sport.
+> **Management wanted AI employees. So we automated management first.**<br>
+> The boss tried it. “Can I get two? I’m double-booked on Monday.”<br>
+> **Job anxiety is a team sport.**
 
 **[▶ Try the two-click demo](https://itguyvv.github.io/distill-your-boss/#en)　 ·　[Build your AI manager](https://itguyvv.github.io/distill-your-boss/ai.html#en)　 ·　[Get the AI skill ↓](https://github.com/itguyvv/distill-your-boss/releases/latest/download/distill-your-boss.zip)**
 
@@ -68,6 +70,14 @@ Running a small video studio? Define your own showrunner. Edit the role, goal, l
 > Use distill-your-boss to interview me. Ask which decision my team waits for when I'm away. Ask one question at a time. Get two examples that worked and one that failed. Draft a guide that says when to proceed, when to stop and who should decide.
 
 **Which download?** The full package teaches your assistant to conduct interviews, plan work and review outcomes. The SKILL.md you export from the lab contains just the role or case guide you created.
+
+## Will it remember last week's mistake?
+
+> “Your shortcut saved the order but we missed a filing. Remember that. What changes for an internal update, a mandatory filing and a report with no context?”
+
+The full skill can keep a local journal. A failure pauses old advice. Confirm which cases differ, then retest with the original evidence grouped by context. After operator approval, **suggest moving flexible updates, escalate filings and ask about ambiguous reports**. The web demo resets on refresh.
+
+[Run the example →](references/learning.md) · [Evidence and limitations](docs/audit.md)
 
 ## Running it with a team
 

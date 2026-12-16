@@ -4,7 +4,7 @@
 
 ## Short post
 
-Everyone was asked to turn their job into an AI skill. Boss, you first.
+Management wanted AI employees. So we automated management first. The boss tried it. “Can I get two? I’m double-booked on Monday.” Job anxiety is a team sport.
 
 We tried turning two successful rush orders into a rule. Then we added one failed case. The rule stopped recommending itself. Try changing the evidence, planning a week or screening a purchase. No account required.
 

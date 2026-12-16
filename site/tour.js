@@ -41,7 +41,10 @@ function tour() {
       "领导：“全员把自己蒸馏成 AI 员工。”\n我：“收到，先蒸馏您。要焦虑，大家一起焦虑。”",
     ),
   );
-  put("interview", t("Interview → Build your AI manager", "开始访谈 → 生成我的 AI 领导"));
+  put(
+    "interview",
+    t("Interview → Build your AI manager", "开始访谈 → 生成我的 AI 领导"),
+  );
   el("interview").href = "ai.html#" + lang();
   put(
     "where",
@@ -205,6 +208,90 @@ function showCase() {
       t("Download the handover skill ↓", "下载这份交接技能 ↓"),
     ][scene],
   );
+  let outputCases = cases;
+  el("split").hidden = el("shareStory").hidden = !paused;
+  put(
+    "split",
+    t("Split the rule and retest →", "分开周报和月报，再考它一次 →"),
+  );
+  put("shareStory", t("Copy the joke & challenge", "复制这个梗和挑战链接"));
+  el("shareStory").onclick = async () => {
+    const story =
+      t(
+        "Boss: “Turn every employee into an AI agent.” Me: “You first.” Boss: “Can I get two? I’m double-booked on Monday.” Could your AI boss spot the exception?",
+        "领导让我们蒸馏 AI 员工，我们先蒸馏了领导。领导看完说：“能再蒸一个吗？周一两个会撞了。” 你能让 AI 领导改口吗？",
+      ) +
+      " https://itguyvv.github.io/distill-your-boss/#" +
+      lang();
+    try {
+      await navigator.clipboard.writeText(story);
+      put("shareStory", t("Copied ✓", "已复制 ✓"));
+    } catch {
+      put("resultHelp", story);
+    }
+  };
+  el("split").onclick = () => {
+    const internal = t(
+      "Rush order / flexible internal update",
+      "急单 / 可协商的内部周报",
+    );
+    const filing = t(
+      "Rush order / mandatory filing",
+      "急单 / 强制报送的监管月报",
+    );
+    outputCases = cases.map((e, i) => ({
+      ...e,
+      trigger: i === 2 ? filing : internal,
+    }));
+    const rules = Manager.distill(outputCases);
+    const checks = Manager.replay(rules, [
+      { id: "T1", trigger: internal, exception: false, expect: action },
+      { id: "T2", trigger: internal, exception: true, expect: null },
+      { id: "T3", trigger: filing, exception: false, expect: null },
+      { id: "T4", trigger, exception: false, expect: null },
+    ]);
+    put(
+      "verdict",
+      t("Retest", "复测通过") + " · " + checks.passed + " / " + checks.total,
+    );
+    put("headline", t("“Can I get a second me?”", "“能再蒸一个我吗？”"));
+    put(
+      "hook",
+      t(
+        "“I’m double-booked on Monday.” — The boss",
+        "领导：“周一有两个会，撞了。”",
+      ),
+    );
+    list.replaceChildren();
+    const labels = zh
+      ? ["可协商周报", "周报有硬期限", "监管月报", "没说哪种报表"]
+      : [
+          "Flexible recap",
+          "Fixed deadline",
+          "Mandatory filing",
+          "Unclear report",
+        ];
+    checks.rows.forEach((r, i) =>
+      create(
+        "p",
+        labels[i] +
+          " · " +
+          (r.actual
+            ? t("Suggest deferral", "建议顺延")
+            : t("Ask the owner", "转交确认")),
+        list,
+      ),
+    );
+    el("split").hidden = true;
+    put("try", t("Download the refined guide ↓", "下载细分后的交接技能 ↓"));
+    put(
+      "resultHelp",
+      t(
+        "Four fictional checks. No data saved.",
+        "四道虚构测试题。刷新后重置。",
+      ),
+    );
+  };
   el("try").onclick = () => {
     if (scene === 2) {
       const md = Manager.skill(
@@ -214,7 +301,7 @@ function showCase() {
             "Protect client delivery. Never defer mandatory reports without authorized review.",
             "保障客户交付。涉及强制报送的事项交由授权人复核。",
           ),
-          events: cases,
+          events: outputCases,
         },
         lang(),
       );

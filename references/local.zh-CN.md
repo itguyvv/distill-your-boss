@@ -32,3 +32,5 @@ node scripts/boss.js create --zh < examples/manager.zh-CN.json
 - worker.js 处理逐行 JSON 事件。digest.js 3600 每小时输出一次复核内容，停止进程即结束。
 
 本地记录默认写入工作目录下 private/team，未加密。请将 BOSS_HOME 指向可信的私有目录。不要向网页目录、Git 仓库或外部系统公开敏感记录。详细示例见[英文接口说明](local.md)。
+
+详见[持续学习与交接](learning.zh-CN.md)。排期和派工可传入 ownerCapacity，为每位负责人指定整数人日，缺人即报错。

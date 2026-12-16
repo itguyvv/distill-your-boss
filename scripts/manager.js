@@ -19,12 +19,28 @@ const Manager = (() => {
   const norm = (s) =>
     text(s).normalize("NFKC").toLowerCase().replace(/\s+/g, " ");
   const clean = (s) => text(s).replace(/[<>\x60|]/g, " ");
-  function plan({ tasks, capacity, goal, deadline }, lang = "en") {
+  function plan(
+    { tasks, capacity, goal, deadline, ownerCapacity },
+    lang = "en",
+  ) {
     const z = lang === "zh";
     if (!Array.isArray(tasks) || !tasks.length || tasks.length > 100)
       throw Error("Expected 1–100 ordered tasks");
     text(goal, "goal");
     text(deadline, "deadline");
+    const limits = new Map();
+    if (ownerCapacity !== undefined) {
+      if (
+        !ownerCapacity ||
+        Array.isArray(ownerCapacity) ||
+        typeof ownerCapacity !== "object"
+      )
+        throw Error("Provide capacity by owner");
+      for (const [name, value] of Object.entries(ownerCapacity)) {
+        if (limits.has(norm(name))) throw Error("Duplicate owner");
+        limits.set(norm(name), units(value));
+      }
+    }
     let free = units(capacity),
       demand = 0;
     const ids = new Set(),
@@ -42,18 +58,26 @@ const Manager = (() => {
       ids.add(id);
       const missing = (t.after ?? []).filter((k) => !done.has(k));
       demand += t.cost;
+      const owner = norm(t.owner);
+      if (ownerCapacity !== undefined && !limits.has(owner))
+        throw Error("Missing capacity for " + t.owner);
+      const overloaded = limits.has(owner) && limits.get(owner) < t.cost;
       const status = missing.length
         ? "blocked"
-        : free < t.cost
+        : free < t.cost || overloaded
           ? "defer"
           : "fit";
       if (status === "fit") {
+        if (limits.has(owner)) limits.set(owner, limits.get(owner) - t.cost);
         free -= t.cost;
         done.add(id);
       }
       allocation.push({
         id,
         owner: text(t.owner, "owner"),
+        ...(overloaded && !missing.length
+          ? { ownerShortfall: t.cost - limits.get(owner) }
+          : {}),
         task: text(t.task, "task"),
         accept: text(t.accept, "acceptance test"),
         cost: t.cost,
@@ -80,7 +104,7 @@ const Manager = (() => {
         " person-days. We have " +
         capacity +
         ". ";
-    const reply =
+    let reply =
       summary +
       (gap
         ? z
@@ -99,6 +123,17 @@ const Manager = (() => {
         : z
           ? "总工时够。请核对并行条件和验收窗口后再承诺日期。"
           : "The total fits. Check individual availability and review windows before committing.");
+    const bottlenecks = allocation.filter((t) => t.ownerShortfall);
+    if (bottlenecks.length) {
+      const who = [...new Set(bottlenecks.map((t) => t.owner))].join(
+        z ? "、" : ", ",
+      );
+      reply =
+        summary +
+        (z
+          ? who + " 的可用工时不足。请确认能否改派或顺延" + wait + "？"
+          : who + " lacks capacity. Can we reassign or defer " + wait + "?");
+    }
     const alternative = gap
       ? z
         ? "保留全部范围需另筹至少 " + gap + " 人日，或缩减同等工作量。"
@@ -116,7 +151,7 @@ const Manager = (() => {
       allocation,
       reply,
       alternative,
-      needsDecision: !!gap,
+      needsDecision: !!gap || !!bottlenecks.length,
     };
   }
   // Deliberately narrow recognizer. Only suggest a draft when both tasks and capacity are explicit.
@@ -285,7 +320,11 @@ const Manager = (() => {
     const r = rules.find((x) => norm(x.trigger) === norm(trigger));
     if (!r || r.status !== "candidate" || exception || r.exceptions.length)
       return { status: "review", rule: r || null };
-    return { status: "suggest", action: r.suggestion, evidence: r.ids };
+    return {
+      status: "suggest",
+      action: r.suggestion,
+      evidence: r.options[0].success,
+    };
   }
   function replay(rules, tests) {
     if (!Array.isArray(tests) || !tests.length)

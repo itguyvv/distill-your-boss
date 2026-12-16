@@ -34,3 +34,5 @@ Before publish, supply a matching successful example and a separate exception ca
 ## Role builder
 
 Run node scripts/boss.js roles to list the 18 templates. Pipe examples/manager.json to the create command to customize a preset. Omit id or set it to custom and supply all seven fields to start from scratch. Use --zh for Chinese defaults. Outputs are editable advisory drafts. User-provided fields retain their language. For multiple installations give each guide its own unique folder and matching frontmatter name.
+
+See [learning and handover](learning.md). For plan or dispatch, optional ownerCapacity maps each owner to whole person-days. Include every owner.

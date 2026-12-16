@@ -1,0 +1,10 @@
+{
+  "base": 1,
+  "confirm": true,
+  "tests": [
+    {"id":"R1","trigger":"rush / flexible internal report","exception":false,"expect":"Defer internal reporting first"},
+    {"id":"R2","trigger":"rush / flexible internal report","exception":true,"expect":null},
+    {"id":"R3","trigger":"rush / mandatory filing","exception":false,"expect":null},
+    {"id":"R4","trigger":"rush request","exception":false,"expect":null}
+  ]
+}

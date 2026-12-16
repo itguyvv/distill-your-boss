@@ -10,6 +10,8 @@ const commands = [
   "export",
   "replay",
   "learn",
+  "refine",
+  "handover",
   "publish",
   "rollback",
   "decide",

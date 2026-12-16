@@ -12,7 +12,14 @@ if (
   );
   process.exit(args.includes("--help") ? 0 : 2);
 }
-const input = ["history", "diff", "board", "review", "roles"].includes(args[0])
+const input = [
+  "handover",
+  "history",
+  "diff",
+  "board",
+  "review",
+  "roles",
+].includes(args[0])
   ? ""
   : require("fs").readFileSync(0, "utf8");
 const lang =
