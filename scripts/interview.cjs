@@ -9,7 +9,32 @@ if (!model) throw Error("Set BOSS_MODEL to your installed model name");
 const port = Number(process.env.BOSS_PORT || 11434);
 if (!Number.isInteger(port) || port < 1 || port > 65535)
   throw Error("Invalid model port");
+const remote = process.env.BOSS_API_BASE;
+if (
+  remote &&
+  (!remote.startsWith("https://") ||
+    new URL(remote).username ||
+    new URL(remote).password ||
+    new URL(remote).search ||
+    new URL(remote).hash)
+)
+  throw Error(
+    "Set a trusted HTTPS API base without credentials or query parameters",
+  );
+const endpoint = remote
+  ? remote.replace(/\/$/, "") + "/chat/completions"
+  : "http://127.0.0.1:" + port + "/v1/chat/completions";
+let calls = [];
 const files = [
+  "/studio.html",
+  "/site/studio.js",
+  "/site/studio.css",
+  "/site/files.js",
+  "/scripts/manager.js",
+  "/scripts/studio.js",
+  "/vendor/fflate.js",
+  "/vendor/pdf.min.js",
+  "/vendor/pdf.worker.min.js",
   "/ai.html",
   "/scripts/roles.js",
   "/site/ai.js",
@@ -28,12 +53,18 @@ http
     };
     if (req.headers.host !== host) return fail(403);
     if (req.method === "GET" && files.includes(req.url)) {
+      if (req.url === "/ai.html" && remote) {
+        res.writeHead(302, { Location: "/studio.html" });
+        return res.end();
+      }
       const ext = path.extname(req.url).slice(1);
       res.setHeader(
         "Content-Type",
         ext === "webp"
           ? "image/webp"
-          : "text/" + (ext === "js" ? "javascript" : ext) + "; charset=utf-8",
+          : "text/" +
+              (["mjs", "js"].includes(ext) ? "javascript" : ext) +
+              "; charset=utf-8",
       );
       return fs
         .createReadStream(path.join(__dirname, "..", req.url))
@@ -54,22 +85,27 @@ http
         data += chunk;
         if (data.length > 16000) return fail(413);
       }
-      const out = await fetch(
-        "http://127.0.0.1:" + port + "/v1/chat/completions",
-        {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          redirect: "error",
-          signal: AbortSignal.timeout(120000),
-          body: JSON.stringify({
-            model,
-            stream: false,
-            temperature: 0.2,
-            max_tokens: 1200,
-            messages: [{ role: "user", content: data }],
-          }),
+      calls = calls.filter((at) => Date.now() - at < 60000);
+      if (calls.length >= 12) return fail(429);
+      calls.push(Date.now());
+      const out = await fetch(endpoint, {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          ...(remote && process.env.BOSS_API_KEY
+            ? { Authorization: "Bearer " + process.env.BOSS_API_KEY }
+            : {}),
         },
-      );
+        redirect: "error",
+        signal: AbortSignal.timeout(120000),
+        body: JSON.stringify({
+          model,
+          stream: false,
+          temperature: 0.2,
+          max_tokens: 1200,
+          messages: [{ role: "user", content: data }],
+        }),
+      });
       if (!out.ok) return fail(502);
       const response = (await out.json()).choices[0].message.content;
       if (typeof response !== "string" || !response.trim()) return fail(502);
@@ -80,5 +116,10 @@ http
     }
   })
   .listen(18736, "127.0.0.1", () =>
-    console.log(origin + "/ai.html#en", origin + "/ai.html#zh"),
+    console.log(
+      origin + "/studio.html#en",
+      origin + "/studio.html#zh",
+      origin + "/ai.html#en",
+      origin + "/ai.html#zh",
+    ),
   );

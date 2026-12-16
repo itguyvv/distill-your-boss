@@ -4,3 +4,5 @@
 *.gif binary
 *.mp4 binary
 *.zip binary
+*.wasm binary
+vendor/* -text

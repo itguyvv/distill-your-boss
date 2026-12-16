@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Boss Studio · Distill Your Boss</title>
+    <meta name="referrer" content="no-referrer" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self' blob:; connect-src 'self' https://huggingface.co https://*.hf.co https://*.huggingface.co; img-src 'self' data: blob:; object-src 'none'; base-uri 'none'; form-action 'none'"
+    />
+    <link rel="icon" href="assets/boss.webp" />
+    <link rel="stylesheet" href="site/studio.css" />
+    <script defer src="scripts/manager.js"></script>
+    <script defer src="scripts/roles.js"></script>
+    <script defer src="scripts/studio.js"></script>
+    <script defer src="vendor/fflate.js"></script>
+    <script defer src="site/files.js"></script>
+    <script defer src="site/studio.js"></script>
+  </head>
+  <body>
+    <header>
+      <a id="logo" href="./">Boss<span>.skill</span></a
+      ><b>STUDIO &nbsp; / &nbsp; 1.0</b><a id="lang"></a>
+    </header>
+    <main>
+      <aside>
+        <img src="assets/manager.webp" alt="" /><label
+          for="role"
+          id="roleTitle"
+        ></label
+        ><select id="role"></select>
+        <h2 id="method"></h2>
+        <p id="process"></p>
+        <strong id="artifact"></strong>
+        <hr />
+        <small id="human"></small>
+        <p id="owner"></p>
+        <button id="download"></button>
+      </aside>
+      <article>
+        <nav>
+          <button id="chatTab"></button><button id="fileTab"></button
+          ><button id="growthTab"></button>
+        </nav>
+        <div class="panel" id="chat">
+          <h1 id="heading"></h1>
+          <p id="question"></p>
+          <div id="thread" aria-live="polite"></div>
+          <div id="choices">
+            <button id="example"></button><button id="wrong"></button>
+          </div>
+          <textarea rows="4" maxlength="1000" id="message"></textarea>
+          <div class="line">
+            <select id="mode"></select
+            ><button id="send" class="primary"></button>
+          </div>
+          <p id="notice" class="muted"></p>
+          <a id="how"></a>
+          <details id="offline" hidden>
+            <summary id="fileToggle"></summary>
+            <label id="localLabel" for="localFile"></label
+            ><input type="file" id="localFile" accept=".gguf" />
+          </details>
+          <button id="stop" hidden></button>
+        </div>
+        <div class="panel" id="file" hidden>
+          <h1 id="fileHeading"></h1>
+          <p id="fileInfo"></p>
+          <input
+            type="file"
+            id="upload"
+            accept=".md,.txt,.csv,.json,.docx,.xlsx,.pdf"
+          /><textarea id="paste" rows="4" maxlength="25000"></textarea
+          ><button id="scan"></button>
+          <div id="rows"></div>
+        </div>
+        <div class="panel" id="growth" hidden>
+          <h1 id="growthHeading"></h1>
+          <p id="growthInfo"></p>
+          <div id="stats"></div>
+          <div id="timeline"></div>
+          <div class="line">
+            <button id="card"></button><button id="export"></button
+            ><button id="share"></button><button id="clear"></button>
+          </div>
+        </div>
+        <p id="status" role="status"></p>
+        <section id="record" hidden>
+          <h2 id="recordTitle"></h2>
+          <label id="lTrigger" for="trigger"></label
+          ><input id="trigger" maxlength="360" />
+          <label id="lAction" for="action"></label
+          ><textarea id="action" maxlength="360" rows="2"></textarea>
+          <label id="lOutcome" for="outcome"></label
+          ><select id="outcome"></select>
+          <label id="lNote" for="note"></label
+          ><input id="note" maxlength="360" />
+          <p id="provenance"></p>
+          <button class="primary" id="save"></button
+          ><button id="cancel"></button>
+        </section>
+        <footer>
+          <label
+            ><input type="checkbox" id="keep" />
+            <span id="keepLabel"></span></label
+          ><button id="manual"></button>
+        </footer>
+      </article>
+    </main>
+  </body>
+</html>

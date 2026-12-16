@@ -6,7 +6,7 @@
 > The boss tried it. “Can I get two? I’m double-booked on Monday.”<br>
 > **Job anxiety is a team sport.**
 
-**[▶ Try the two-click demo](https://itguyvv.github.io/distill-your-boss/#en)　 ·　[Build your AI manager](https://itguyvv.github.io/distill-your-boss/ai.html#en)　 ·　[Get the AI skill ↓](https://github.com/itguyvv/distill-your-boss/releases/latest/download/distill-your-boss.zip)**
+**[Ask an AI manager](https://itguyvv.github.io/distill-your-boss/studio.html#en)　 ·　[▶ Try the two-click demo](https://itguyvv.github.io/distill-your-boss/#en)　 ·　[Build your AI manager](https://itguyvv.github.io/distill-your-boss/ai.html#en)　 ·　[Get the AI skill ↓](https://github.com/itguyvv/distill-your-boss/releases/latest/download/distill-your-boss.zip)**
 
 **Boss.skill turns “we need to ask the boss” into a handover guide.** Bring a few past decisions. Capture what usually works, when to stop and who has the final say. Share the guide with a teammate or use it in your AI assistant.
 
@@ -18,7 +18,15 @@ Twice before, the manager postponed an internal recap to deliver on time. This w
 
 [**Try it yourself →**](https://itguyvv.github.io/distill-your-boss/#en) Click **Distill these two decisions**, then **Add the missed filing**. Download the resulting handover skill without filling out a form.
 
-**Two ways to try it.** The [quick demo](https://itguyvv.github.io/distill-your-boss/#en) runs local rules. In the [AI interview](https://itguyvv.github.io/distill-your-boss/ai.html#en), share a decision, answer a follow-up, edit the resulting skill and test it on a new case. Use a supported browser model, a local server or copy and paste with your AI assistant. Redact inputs and review each field before export.
+## Teach your next manager what went wrong
+
+[![Boss Studio running local rules. Two two-day tasks and two days available leave a two-day shortfall.](assets/workspace-en.png)](https://itguyvv.github.io/distill-your-boss/studio.html#en)
+
+1. **Ask a manager.** Choose a role and try “Two days to fix, one day to verify. Can we ship in two?” On-device Qwen downloads about 491 MB on first use. Choose rules for an instant preview.
+2. **Bring a source.** Review one decision from a meeting, policy or chat. Import text PDFs, DOCX, XLSX, TXT, Markdown, CSV or JSON.
+3. **Correct a call.** Say “That last suggestion about checkout was wrong.” Pick the case, log the outcome and check Growth for disputed advice. Saving in this browser is optional.
+
+[Setup and privacy](docs/studio.md) · [Build a custom manager](https://itguyvv.github.io/distill-your-boss/ai.html#en) · [Measurements and limits](bench/README.md)
 
 ## Which decisions keep landing on your desk?
 

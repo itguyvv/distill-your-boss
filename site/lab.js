@@ -253,6 +253,12 @@ function update() {
         ),
       );
       try {
+        const playbook = Roles.list(lang()).find((p) => p.id === r.id);
+        if (playbook) {
+          line(playbook.method + " · " + playbook.process);
+          line(playbook.artifact);
+          line(playbook.exercise);
+        }
         file = Roles.create(r, lang());
       } catch (err) {
         put("note", err.message);

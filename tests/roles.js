@@ -43,6 +43,7 @@ for (const lang of ["en", "zh"]) {
 }
 for (const path of [
   "index.html",
+  "studio.html",
   "ai.html",
   "office.html",
   "README.md",

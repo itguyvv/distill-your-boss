@@ -1,5 +1,8 @@
 # BossBench · Evaluation guide
 
+[v1.0 · 532 paired scenarios and a small pilot](../bench/README.md)
+
+
 ## Reproduce the engineering checks
 
 ```sh

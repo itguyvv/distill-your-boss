@@ -1,6 +1,6 @@
 ---
 name: distill-your-boss
-description: "Turn management cases into a portable decision guide. Use for a manager handover, delegated work, task allocation, approvals, upward communication, decision rehearsal, corrections to past advice, learning from outcomes and human/AI teams."
+description: "Turn management cases into a portable decision guide. Use for a manager handover, delegated work, task allocation, approvals, upward communication, decision rehearsal, importing meeting notes and policy documents, corrections to past advice, growth reports, learning from outcomes and human/AI teams."
 ---
 
 # Boss.skill
@@ -21,6 +21,12 @@ Choose the smallest workflow that solves the request. Commands below are convers
 4. **/manage-up, /boss-simulate, /boss-reply** — Separate fact from inferred intent. Draft one respectful message with a concrete option, a trade-off and one decision question. Retain existing commitments. For rehearsal simulate the toughest plausible objection, label it hypothetical and give a defensible answer. Never attribute invented statements to a real person.
 5. **/boss-learn, /boss-bench** — Compare the expected and observed outcome, extract a candidate exception or rule, and test on held-out cases including a refusal. Use the local contract for versioning. Never promote rules or write data without the operator's request. Review failed and contrary evidence first. Show the diff and rollback target. No change in spending authority.
 6. **/boss-lint, /boss-fix, /boss-report, /boss-test** — Optional office satire. Run the corresponding legacy mode. Discard findings resolved by context. A public receipt may include only generic jokes, counts and codes. Never score a person.
+
+## Studio and source materials
+
+For workplace materials, corrections or a growth report, open [Studio workflows](references/studio.md). Match the language of the operator. For a named profession, read that role with roles and use its process, practice question, artifact and escalation owner. Use the question as a demonstration only. No fictional outcome belongs in the journal.
+
+If the user points out a bad suggestion, search the same team's journal with recall first. If only a recent list is returned, acknowledge uncertainty. Confirm the original action, its actual result and why before feedback. Run growth after recording it. Explain the effect on the next decision, including any paused rule. Never treat one correction as proof of improvement.
 
 ## Learn from the work
 

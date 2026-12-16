@@ -20,6 +20,12 @@ jobs:
       - run: node tests/integration.js
       - run: node tests/roles.js
       - run: node tests/learning.js
+      - run: node tests/studio.js
+      - run: node tests/bench.js
+      - run: node --check site/studio.js
+      - run: node --check site/files.js
+      - run: node --input-type=module --check < site/brain.js
+      - run: node --check bench/trial.mjs
       - run: node --check site/app.js
       - run: node --check site/lab.js
       - run: node --check site/tour.js

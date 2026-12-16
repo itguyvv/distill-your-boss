@@ -6,7 +6,7 @@
 > 领导试了五分钟：“能再蒸一个我吗？周一两个会撞了。”<br>
 > **要焦虑，大家一起焦虑。**
 
-**[▶ 点两下，体验领导改口](https://itguyvv.github.io/distill-your-boss/#zh)　 ·　[访谈生成我的 AI 领导](https://itguyvv.github.io/distill-your-boss/ai.html#zh)　 ·　[下载 AI 技能包 ↓](https://github.com/itguyvv/distill-your-boss/releases/latest/download/distill-your-boss.zip)**
+**[和 AI 领导对话](https://itguyvv.github.io/distill-your-boss/studio.html#zh)　 ·　[▶ 点两下，体验领导改口](https://itguyvv.github.io/distill-your-boss/#zh)　 ·　[定制领导](https://itguyvv.github.io/distill-your-boss/ai.html#zh)　 ·　[下载 AI 技能包 ↓](https://github.com/itguyvv/distill-your-boss/releases/latest/download/distill-your-boss.zip)**
 
 **Boss.skill 帮你把“这事平时得问老板”写成团队能用的交接指南。** 拿几次真实决定，提炼出常用做法、失效条件和最后该找谁拍板。导出的技能可以交给同事，也可以装进 AI 助手。
 
@@ -18,7 +18,15 @@
 
 [**自己试试 →**](https://itguyvv.github.io/distill-your-boss/#zh) 点「一键蒸馏这两次决定」，再点「加入一次逾期记录」。不用填表就能下载这份带反例的交接技能。
 
-**两种玩法**　[两步演示](https://itguyvv.github.io/distill-your-boss/#zh) 只跑本地规则。[AI 访谈](https://itguyvv.github.io/distill-your-boss/ai.html#zh) 从一次决定开始，追问例外、生成可编辑的领导技能，再拿新问题试一试。可用支持该语言的浏览器内置模型或本地服务，也可复制到自己的 AI 助手并粘回结果。请先脱敏，导出前逐项核对。
+## 把你上次踩过的坑，教给下一位领导
+
+[![工作台实机截图。项目经理用本地规则算出两个任务还差两个人日。](assets/workspace-zh.png)](https://itguyvv.github.io/distill-your-boss/studio.html#zh)
+
+1. **问领导**　选岗位，试试“修复两天，验收一天，能两天交吗？”浏览器可在本机运行小模型，首次下载约 491 MB。免下载体验请选择本地规则。
+2. **带上资料**　从会议纪要、制度或聊天记录选一条，核对场景和实际做法。支持文字 PDF、DOCX、XLSX、TXT、Markdown、CSV 和 JSON。
+3. **教它改口**　输入“上次插单那个建议有问题”，选中原案例，补充结果。成长档案会标出有反例的经验。按需勾选本机保存。
+
+[使用与隐私](docs/studio.zh-CN.md) · [定制自己的 AI 领导](https://itguyvv.github.io/distill-your-boss/ai.html#zh) · [评测与局限](bench/README.zh-CN.md)
 
 ## 你的工作，哪件事最常等人拍板？
 

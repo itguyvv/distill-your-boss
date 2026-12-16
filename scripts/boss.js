@@ -13,6 +13,7 @@ if (
   process.exit(args.includes("--help") ? 0 : 2);
 }
 const input = [
+  "growth",
   "handover",
   "history",
   "diff",

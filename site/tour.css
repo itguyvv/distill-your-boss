@@ -300,6 +300,7 @@ body:not(.home) .hero {
   white-space: pre-line;
   text-wrap: pretty;
 }
+#studio,
 #interview {
   display: inline-block;
   margin-top: 13px;
@@ -307,6 +308,7 @@ body:not(.home) .hero {
   font-size: 16px;
 }
 @media (max-width: 700px) {
+  #studio,
   #interview {
     font-size: 14px;
     padding: 7px 10px;
@@ -330,4 +332,17 @@ body:not(.home) .hero {
 }
 #resultHelp {
   overflow-wrap: anywhere;
+}
+
+#interview {
+  padding-inline: 9px;
+  font-size: 15px;
+  text-underline-offset: 4px;
+}
+@media (max-width: 420px) {
+  #studio,
+  #interview {
+    font-size: 13px;
+    padding-inline: 6px;
+  }
 }

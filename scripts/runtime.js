@@ -2,6 +2,7 @@
 const fs = require("node:fs"),
   path = require("node:path"),
   M = require("./manager");
+const Studio = require("./studio");
 const L = require("./learning");
 function run(
   command,
@@ -32,19 +33,56 @@ function run(
       changed = true;
     }
     switch (command) {
+      case "recall":
+        return Studio.recall(L.memory(state).events, data.query);
+      case "growth":
+        return Studio.growth(
+          L.memory(state).events,
+          derive(),
+          state.versions,
+          state.active,
+        );
+      case "feedback":
       case "learn": {
-        const all = state.events.concat(data.events || []);
+        if (command === "feedback")
+          data = { events: [Studio.feedback(L.memory(state).events, data)] };
+        if (!Array.isArray(data.events)) throw Error("Provide an event array");
+        for (const e of data.events) {
+          if (command === "learn" && e.corrects !== undefined)
+            throw Error("Use feedback for linked corrections");
+          if (command === "feedback" && typeof e.note === "string")
+            L.key(e.note);
+          for (const field of ["source", "note"])
+            if (e[field] !== undefined) L.key(e[field]);
+        }
+        const all = state.events.concat(
+          data.events.map((e) =>
+            Object.fromEntries(
+              [
+                "id",
+                "trigger",
+                "action",
+                "outcome",
+                "exception",
+                "source",
+                "note",
+                "corrects",
+              ]
+                .filter((k) => e[k] !== undefined)
+                .map((k) => [k, e[k]]),
+            ),
+          ),
+        );
         M.distill(all);
         L.checkNew(state, data.events || []);
         const before = state.events.length;
-        state.events = [
-          ...new Map(
-            all.map((e) => [
-              e.id.trim().normalize("NFKC").toLowerCase().replace(/\s+/g, " "),
-              e,
-            ]),
-          ).values(),
-        ];
+        const seen = new Set();
+        state.events = all.filter((e) => {
+          const key = L.key(e.id);
+          if (seen.has(key)) return false;
+          seen.add(key);
+          return true;
+        });
         if (state.events.length > before)
           record({ added: state.events.length - before });
         output = { added: state.events.length - before, rules: derive() };

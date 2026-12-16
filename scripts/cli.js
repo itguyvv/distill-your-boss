@@ -1,6 +1,10 @@
 const M = require("./manager");
 const Roles = require("./roles");
 const commands = [
+  "recall",
+  "feedback",
+  "growth",
+  "preview",
   "roles",
   "create",
   "plan",
@@ -23,6 +27,9 @@ const commands = [
   "review",
 ];
 function execute(mode, raw, lang) {
+  if (mode === "preview") return require("./studio").preview(raw);
+  if (mode === "recall")
+    return require("./runtime").run("recall", { query: raw }, lang);
   if (mode === "parse")
     return M.parse(raw) ?? { status: "needs-structured-input" };
   const data = raw.trim() ? JSON.parse(raw.replace(/^\uFEFF/, "")) : {};

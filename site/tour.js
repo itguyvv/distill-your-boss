@@ -41,10 +41,9 @@ function tour() {
       "领导：“全员把自己蒸馏成 AI 员工。”\n我：“收到，先蒸馏您。要焦虑，大家一起焦虑。”",
     ),
   );
-  put(
-    "interview",
-    t("Interview → Build your AI manager", "开始访谈 → 生成我的 AI 领导"),
-  );
+  put("studio", t("Ask an AI manager →", "和 AI 领导对话 →"));
+  el("studio").href = "studio.html#" + lang();
+  put("interview", t("Build my own", "定制领导"));
   el("interview").href = "ai.html#" + lang();
   put(
     "where",
