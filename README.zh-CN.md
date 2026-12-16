@@ -1,11 +1,10 @@
 [English](README.md)　·　**简体中文**
 
-[![Boss.skill 蒸馏你的领导。把领导的经验做成 AI 技能，人去休假，团队照样知道怎么做。](assets/cover-zh.png)](https://itguyvv.github.io/distill-your-boss/#zh)
+[![Boss.skill — 领导天天催我们把自己蒸馏成 AI 员工。 于是，我们先把领导蒸馏了。 要焦虑，大家一起焦虑。](assets/cover-zh.png)](https://itguyvv.github.io/distill-your-boss/#zh)
 
-**[▶ 点两下，体验领导改口](https://itguyvv.github.io/distill-your-boss/#zh)　 ·　[从 18 个岗位选一个](https://itguyvv.github.io/distill-your-boss/#zh-roles)　 ·　[下载 AI 技能包 ↓](https://github.com/itguyvv/distill-your-boss/releases/latest/download/distill-your-boss.zip)**
+> **领导天天催我们把自己蒸馏成 AI 员工。于是，我们先把领导蒸馏了。** 要焦虑，大家一起焦虑。
 
-> 公司要求全员把自己的工作做成 AI 技能。<br>
-> 收到。领导，您先请。
+**[▶ 点两下，体验领导改口](https://itguyvv.github.io/distill-your-boss/#zh)　 ·　[访谈生成我的 AI 领导](https://itguyvv.github.io/distill-your-boss/ai.html#zh)　 ·　[下载 AI 技能包 ↓](https://github.com/itguyvv/distill-your-boss/releases/latest/download/distill-your-boss.zip)**
 
 **Boss.skill 帮你把“这事平时得问老板”写成团队能用的交接指南。** 拿几次真实决定，提炼出常用做法、失效条件和最后该找谁拍板。导出的技能可以交给同事，也可以装进 AI 助手。
 
@@ -17,7 +16,7 @@
 
 [**自己试试 →**](https://itguyvv.github.io/distill-your-boss/#zh) 点「一键蒸馏这两次决定」，再点「加入一次逾期记录」。不用填表就能下载这份带反例的交接技能。
 
-**网页靠本地规则运行，不调用大模型，不上传你的输入。** 想让 AI 读材料、追问细节或陪你练汇报？[把技能装进 AI 助手](#让-ai-采访你)。
+**两种玩法**　[两步演示](https://itguyvv.github.io/distill-your-boss/#zh) 只跑本地规则。[AI 访谈](https://itguyvv.github.io/distill-your-boss/ai.html#zh) 从一次决定开始，追问例外、生成可编辑的领导技能，再拿新问题试一试。可用支持该语言的浏览器内置模型或本地服务，也可复制到自己的 AI 助手并粘回结果。请先脱敏，导出前逐项核对。
 
 ## 你的工作，哪件事最常等人拍板？
 

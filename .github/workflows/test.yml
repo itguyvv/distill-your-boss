@@ -22,3 +22,5 @@ jobs:
       - run: node --check site/app.js
       - run: node --check site/lab.js
       - run: node --check site/tour.js
+      - run: node --check site/ai.js
+      - run: node --check scripts/interview.cjs

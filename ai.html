@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; connect-src 'self'; base-uri 'none'; object-src 'none'; form-action 'none'"
+    />
+    <title>Boss.skill | Manager interview</title>
+    <link rel="icon" href="assets/boss.webp" />
+    <link rel="stylesheet" href="site/lab.css" />
+    <link rel="stylesheet" href="site/ai.css" />
+    <script defer src="scripts/roles.js"></script>
+    <script defer src="site/ai.js"></script>
+  </head>
+  <body>
+    <header>
+      <strong>Boss<span>.skill</span></strong>
+      <nav><a id="home"></a><a id="switch"></a></nav>
+    </header>
+    <main>
+      <div class="intro">
+        <div>
+          <small id="tag"></small>
+          <h1 id="title"></h1>
+          <p id="info"></p>
+        </div>
+        <img src="assets/manager.webp" alt="" />
+      </div>
+      <section>
+        <label id="modeLabel" for="mode"></label
+        ><select id="mode"></select>
+        <p id="privacy"></p>
+        <a id="help"></a>
+      </section>
+      <section id="panel">
+        <small id="step"></small>
+        <h2 id="question" tabindex="-1"></h2>
+        <div id="setup">
+          <label id="roleLabel" for="role"></label
+          ><select id="role"></select>
+        </div>
+        <div id="fields"></div>
+        <textarea
+          id="answer"
+          maxlength="1800"
+          rows="4"
+          aria-labelledby="question"
+        ></textarea>
+        <button id="next" class="dark"></button>
+        <div id="manual" hidden>
+          <p id="guide"></p>
+          <textarea
+            readonly
+            rows="5"
+            id="prompt"
+            aria-labelledby="guide"
+          ></textarea>
+          <button id="copy"></button><label id="paste" for="result"></label
+          ><textarea id="result" rows="4" maxlength="8000"></textarea
+          ><button id="accept" class="dark"></button>
+        </div>
+        <p id="status" role="status"></p>
+      </section>
+      <section id="trial" hidden>
+        <h2 id="check"></h2>
+        <p id="warning"></p>
+        <button id="save"></button><label for="test" id="testLabel"></label
+        ><textarea id="test" rows="3" maxlength="1800"></textarea
+        ><button id="ask" class="dark"></button>
+        <p id="reply"></p>
+      </section>
+      <button id="reset"></button>
+    </main>
+  </body>
+</html>

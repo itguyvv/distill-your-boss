@@ -295,3 +295,25 @@ body:not(.home) .hero {
     font-size: 10px;
   }
 }
+
+#lead {
+  white-space: pre-line;
+  text-wrap: pretty;
+}
+#interview {
+  display: inline-block;
+  margin-top: 13px;
+  font-weight: bold;
+  font-size: 16px;
+}
+@media (max-width: 700px) {
+  #interview {
+    font-size: 14px;
+    padding: 7px 10px;
+    margin-top: 9px;
+  }
+  .hero #lead {
+    font-size: 14px;
+    line-height: 1.42;
+  }
+}

@@ -1,11 +1,10 @@
 **English**　·　[Chinese (ZH)](README.zh-CN.md)
 
-[![Boss.skill — Distill Your Boss. Turn your judgment into an AI skill your team can use while you’re away.](assets/cover-en.png)](https://itguyvv.github.io/distill-your-boss/#en)
+[![Boss.skill — Management wanted AI employees. So we automated management first. Job anxiety is a team sport.](assets/cover-en.png)](https://itguyvv.github.io/distill-your-boss/#en)
 
-**[▶ Try the two-click demo](https://itguyvv.github.io/distill-your-boss/#en)　 ·　[Pick one of 18 roles](https://itguyvv.github.io/distill-your-boss/#en-roles)　 ·　[Get the AI skill ↓](https://github.com/itguyvv/distill-your-boss/releases/latest/download/distill-your-boss.zip)**
+> **Management wanted AI employees. So we automated management first.** Job anxiety is a team sport.
 
-> Everyone was asked to turn their job into an AI skill.<br>
-> Sure. Boss, you first.
+**[▶ Try the two-click demo](https://itguyvv.github.io/distill-your-boss/#en)　 ·　[Build your AI manager](https://itguyvv.github.io/distill-your-boss/ai.html#en)　 ·　[Get the AI skill ↓](https://github.com/itguyvv/distill-your-boss/releases/latest/download/distill-your-boss.zip)**
 
 **Boss.skill turns “we need to ask the boss” into a handover guide.** Bring a few past decisions. Capture what usually works, when to stop and who has the final say. Share the guide with a teammate or use it in your AI assistant.
 
@@ -17,7 +16,7 @@ Twice before, the manager postponed an internal recap to deliver on time. This w
 
 [**Try it yourself →**](https://itguyvv.github.io/distill-your-boss/#en) Click **Distill these two decisions**, then **Add the missed filing**. Download the resulting handover skill without filling out a form.
 
-**The browser demo uses local rules. No model calls or input uploads.** For an interview, free-form notes or a rehearsal, [use the skill in your AI assistant](#let-your-ai-assistant-interview-you).
+**Two ways to try it.** The [quick demo](https://itguyvv.github.io/distill-your-boss/#en) runs local rules. In the [AI interview](https://itguyvv.github.io/distill-your-boss/ai.html#en), share a decision, answer a follow-up, edit the resulting skill and test it on a new case. Use a supported browser model, a local server or copy and paste with your AI assistant. Redact inputs and review each field before export.
 
 ## Which decisions keep landing on your desk?
 

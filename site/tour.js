@@ -37,18 +37,20 @@ function tour() {
   put(
     "lead",
     t(
-      "Turn past decisions into an AI skill your team can reuse. Teach it when to ask you first.",
-      "把你做过的决定变成团队能复用的 AI 技能。让大家知道怎么做，什么时候必须问你。",
+      "Boss: “Turn every employee into an AI agent.”\nMe: “You first, boss. Job anxiety is a team sport.”",
+      "领导：“全员把自己蒸馏成 AI 员工。”\n我：“收到，先蒸馏您。要焦虑，大家一起焦虑。”",
     ),
   );
+  put("interview", t("Interview → Build your AI manager", "开始访谈 → 生成我的 AI 领导"));
+  el("interview").href = "ai.html#" + lang();
   put(
     "where",
     t(
-      "This demo runs local rules. For an AI interview, use the skill in your assistant.",
-      "网页用本地规则演练，不调用大模型。想让 AI 采访你？把技能装进 AI 助手。",
+      "This example uses local rules. The interview works with a supported local model or your own AI assistant.",
+      "此处用本地规则演练。访谈可使用支持的本机模型，也可搭配自己的 AI 助手。",
     ),
   );
-  put("how", t("Use with AI", "用 AI 访谈"));
+  put("how", t("Install in your assistant", "安装到 AI 助手"));
   put(
     "instructions",
     t(
